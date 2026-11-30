@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "fetchedAt": "2026-11-29T13:41:19.564Z",
+ "date": "2026-11-30",
+ "fetchedAt": "2026-11-30T15:58:55.575Z",
  "shops": [
   {
    "id": "card-corner",
@@ -10,7 +10,7 @@
    "raw": 248,
    "displays": 173,
    "matched": 169,
-   "seconds": 28
+   "seconds": 27
   },
   {
    "id": "gate-to-the-games",
@@ -20,7 +20,7 @@
    "raw": 174,
    "displays": 119,
    "matched": 119,
-   "seconds": 21
+   "seconds": 18
   },
   {
    "id": "trader-online",
@@ -80,9 +80,9 @@
    "shop": "card-corner",
    "title": "Pokemon Gem Pack 5 Display (CBB5C)",
    "url": "https://www.card-corner.de/Pokemon-Gem-Pack-5-Display-CBB5C",
-   "price": 34.99,
+   "price": 39.99,
    "shipping": 5.49,
-   "total": 40.48,
+   "total": 45.48,
    "stock": "in",
    "lang": "cn",
    "langSource": "region",
@@ -94,29 +94,15 @@
    "shop": "card-corner",
    "title": "Pokemon Mega Entwicklung 18er Display",
    "url": "https://www.card-corner.de/Pokemon-Mega-Entwicklung-18er-Display",
-   "price": 109.99,
+   "price": 94.99,
    "shipping": 5.49,
-   "total": 115.48,
+   "total": 100.48,
    "stock": "in",
    "lang": "de",
    "langSource": "setname",
    "boosters": 18,
    "cmId": 834825,
    "cmName": "Mega Evolution Booster Box (18 Boosters)"
-  },
-  {
-   "shop": "card-corner",
-   "title": "Pokemon Gem Pack 4 Display (CBB4C)",
-   "url": "https://www.card-corner.de/Pokemon-Gem-Pack-4-Display-CBB4C",
-   "price": 24.99,
-   "shipping": 5.49,
-   "total": 30.48,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "region",
-   "boosters": null,
-   "cmId": 866295,
-   "cmName": "CBB4C: Gem Pack Vol. 4 Booster Box"
   },
   {
    "shop": "card-corner",
@@ -134,17 +120,17 @@
   },
   {
    "shop": "card-corner",
-   "title": "Pokemon MEGA Dream EX (M2a) Display",
-   "url": "https://www.card-corner.de/Pokemon-MEGA-Dream-EX-M2a-Display",
-   "price": 84.99,
+   "title": "Pokemon Gem Pack 4 Display (CBB4C)",
+   "url": "https://www.card-corner.de/Pokemon-Gem-Pack-4-Display-CBB4C",
+   "price": 27.99,
    "shipping": 5.49,
-   "total": 90.48,
+   "total": 33.48,
    "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
+   "lang": "cn",
+   "langSource": "region",
    "boosters": null,
-   "cmId": 858380,
-   "cmName": "MEGA Dream ex Booster Box"
+   "cmId": 866295,
+   "cmName": "CBB4C: Gem Pack Vol. 4 Booster Box"
   },
   {
    "shop": "card-corner",
@@ -176,11 +162,25 @@
   },
   {
    "shop": "card-corner",
+   "title": "Pokemon MEGA Dream EX (M2a) Display",
+   "url": "https://www.card-corner.de/Pokemon-MEGA-Dream-EX-M2a-Display",
+   "price": 84.99,
+   "shipping": 5.49,
+   "total": 90.48,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 858380,
+   "cmName": "MEGA Dream ex Booster Box"
+  },
+  {
+   "shop": "card-corner",
    "title": "Pokemon Mega Entwicklung Display",
    "url": "https://www.card-corner.de/Pokemon-Mega-Entwicklung-Display",
-   "price": 199.99,
+   "price": 174.99,
    "shipping": 5.49,
-   "total": 205.48,
+   "total": 180.48,
    "stock": "in",
    "lang": "de",
    "langSource": "setname",
@@ -206,9 +206,9 @@
    "shop": "card-corner",
    "title": "Pokemon Gem Pack 2 Display (CBB2C)",
    "url": "https://www.card-corner.de/Pokemon-Gem-Pack-2-Display-CBB2C",
-   "price": 69.99,
+   "price": 79.99,
    "shipping": 5.49,
-   "total": 75.48,
+   "total": 85.48,
    "stock": "in",
    "lang": "cn",
    "langSource": "region",
@@ -274,20 +274,6 @@
   },
   {
    "shop": "card-corner",
-   "title": "Pokemon Delta Reign Display",
-   "url": "https://www.card-corner.de/Pokemon-Delta-Reign-Display",
-   "price": 199.99,
-   "shipping": 5.49,
-   "total": 205.48,
-   "stock": "in",
-   "lang": "en",
-   "langSource": "setname",
-   "boosters": null,
-   "cmId": 903956,
-   "cmName": "Delta Reign Booster Box"
-  },
-  {
-   "shop": "card-corner",
    "title": "Pokemon Clay Burst Display (sv2D)",
    "url": "https://www.card-corner.de/Pokemon-Clay-Burst-Display-sv2D",
    "price": 85.99,
@@ -299,6 +285,20 @@
    "boosters": null,
    "cmId": 702933,
    "cmName": "Clay Burst Booster Box"
+  },
+  {
+   "shop": "card-corner",
+   "title": "Pokemon Delta Reign Display",
+   "url": "https://www.card-corner.de/Pokemon-Delta-Reign-Display",
+   "price": 199.99,
+   "shipping": 5.49,
+   "total": 205.48,
+   "stock": "in",
+   "lang": "en",
+   "langSource": "setname",
+   "boosters": null,
+   "cmId": 903956,
+   "cmName": "Delta Reign Booster Box"
   },
   {
    "shop": "card-corner",
@@ -327,20 +327,6 @@
    "boosters": null,
    "cmId": 804827,
    "cmName": "Battle Partners Booster Box"
-  },
-  {
-   "shop": "card-corner",
-   "title": "Pokemon VMAX Climax Display (s8b)",
-   "url": "https://www.card-corner.de/Pokemon-VMAX-Climax-Display-s8b",
-   "price": 179.99,
-   "shipping": 5.49,
-   "total": 185.48,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 576800,
-   "cmName": "VMAX Climax Booster Box"
   },
   {
    "shop": "card-corner",
@@ -554,17 +540,17 @@
   },
   {
    "shop": "card-corner",
-   "title": "Pokemon Shocking Volt Tackle Display (s4)",
-   "url": "https://www.card-corner.de/Pokemon-Shocking-Volt-Tackle-Display-s4",
-   "price": 199.99,
-   "shipping": 5.49,
-   "total": 205.48,
+   "title": "Pokemon Scarlet & Violet Display - 36 Booster",
+   "url": "https://www.card-corner.de/Pokemon-Scarlet-Violet-Display-36-Booster",
+   "price": 209.99,
+   "shipping": 0,
+   "total": 209.99,
    "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 494479,
-   "cmName": "Shocking Volt Tackle Booster Box"
+   "lang": "en",
+   "langSource": "setname",
+   "boosters": 36,
+   "cmId": 692092,
+   "cmName": "Scarlet & Violet Booster Box"
   },
   {
    "shop": "card-corner",
@@ -625,6 +611,20 @@
   },
   {
    "shop": "card-corner",
+   "title": "Pokemon VMAX Climax Display (s8b)",
+   "url": "https://www.card-corner.de/Pokemon-VMAX-Climax-Display-s8b",
+   "price": 179.99,
+   "shipping": 5.49,
+   "total": 185.48,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 576800,
+   "cmName": "VMAX Climax Booster Box"
+  },
+  {
+   "shop": "card-corner",
    "title": "Pokemon Inferno X (M2) Display",
    "url": "https://www.card-corner.de/Pokemon-Inferno-X-M2-Display",
    "price": 109.99,
@@ -670,9 +670,9 @@
    "shop": "card-corner",
    "title": "Pokemon 30th Celebration (M6a) Display",
    "url": "https://www.card-corner.de/Pokemon-30th-Celebration-M6a-Display",
-   "price": 149.99,
+   "price": 159.99,
    "shipping": 5.49,
-   "total": 155.48,
+   "total": 165.48,
    "stock": "out",
    "lang": "jp",
    "langSource": "titel",
@@ -1888,20 +1888,6 @@
   },
   {
    "shop": "card-corner",
-   "title": "Pokemon Scarlet & Violet Display - 36 Booster",
-   "url": "https://www.card-corner.de/Pokemon-Scarlet-Violet-Display-36-Booster",
-   "price": 209.99,
-   "shipping": 0,
-   "total": 209.99,
-   "stock": "out",
-   "lang": "en",
-   "langSource": "setname",
-   "boosters": 36,
-   "cmId": 692092,
-   "cmName": "Scarlet & Violet Booster Box"
-  },
-  {
-   "shop": "card-corner",
    "title": "Pokemon Scarlet EX Display (sv1S)",
    "url": "https://www.card-corner.de/Pokemon-Scarlet-EX-Display-sv1S",
    "price": 89.99,
@@ -1969,6 +1955,20 @@
    "boosters": null,
    "cmId": 740461,
    "cmName": "Shiny Treasure ex Booster Box"
+  },
+  {
+   "shop": "card-corner",
+   "title": "Pokemon Shocking Volt Tackle Display (s4)",
+   "url": "https://www.card-corner.de/Pokemon-Shocking-Volt-Tackle-Display-s4",
+   "price": 199.99,
+   "shipping": 5.49,
+   "total": 205.48,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 494479,
+   "cmName": "Shocking Volt Tackle Booster Box"
   },
   {
    "shop": "card-corner",
@@ -4653,20 +4653,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Terastal Festival ex 10er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-terastal-festival-ex-display-jpn",
-   "price": 179.99,
-   "shipping": 4.99,
-   "total": 184.98,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 10,
-   "cmId": 794934,
-   "cmName": "Terastal Festival ex Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 7 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-7-booster-box-chinesich",
    "price": 34.9,
@@ -4706,20 +4692,6 @@
    "boosters": null,
    "cmId": 828354,
    "cmName": "White Flare JP Deluxe Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Stellar Crystal CSV9C Jumbo Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-stellar-crystal-csv9c-jumbo-booster-display-chinesisch",
-   "price": 49.9,
-   "shipping": 4.99,
-   "total": 54.89,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 885521,
-   "cmName": "CSV9C: Stellar Crystal Jumbo Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -4779,6 +4751,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Aura Seeker M7 Booster Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-japanisch",
+   "price": 74.9,
+   "shipping": 4.99,
+   "total": 79.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918805,
+   "cmName": "Aura Seeker Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 2 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-2-booster-box-chinesisch-sammler-edition",
    "price": 69.9,
@@ -4818,20 +4804,6 @@
    "boosters": null,
    "cmId": 840066,
    "cmName": "CSV5C: Dark Crystal Blaze Jumbo Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Aura Seeker M7 Booster Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-japanisch",
-   "price": 74.9,
-   "shipping": 4.99,
-   "total": 79.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918805,
-   "cmName": "Aura Seeker Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -5018,6 +4990,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Verlorener Ursprung Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-verlorener-ursprung-booster-display-deutsch",
+   "price": 429.9,
+   "shipping": 4.99,
+   "total": 434.89,
+   "stock": "in",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 665526,
+   "cmName": "Lost Origin Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Mega Evolution Pitch Black Booster Display - EN",
    "url": "https://cardcosmos.de/products/pokemon-mega-evolution-pitch-black-booster-display-englisch",
    "price": 219.9,
@@ -5043,20 +5029,6 @@
    "boosters": null,
    "cmId": 834827,
    "cmName": "Mega Evolution Enhanced Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Verlorener Ursprung Booster Display - DE",
-   "url": "https://cardcosmos.de/products/pokemon-verlorener-ursprung-booster-display-deutsch",
-   "price": 429.9,
-   "shipping": 4.99,
-   "total": 434.89,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 665526,
-   "cmName": "Lost Origin Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -5169,6 +5141,20 @@
    "boosters": null,
    "cmId": 889724,
    "cmName": "CSV9.5C: Terastal Gathering Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Terastal Festival ex 10er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-terastal-festival-ex-display-jpn",
+   "price": 179.99,
+   "shipping": 4.99,
+   "total": 184.98,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 10,
+   "cmId": 794934,
+   "cmName": "Terastal Festival ex Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -5379,6 +5365,20 @@
    "boosters": 30,
    "cmId": 719790,
    "cmName": "Ruler of the Black Flame Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Stellar Crystal CSV9C Jumbo Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-stellar-crystal-csv9c-jumbo-booster-display-chinesisch",
+   "price": 49.9,
+   "shipping": 4.99,
+   "total": 54.89,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 885521,
+   "cmName": "CSV9C: Stellar Crystal Jumbo Booster Box"
   },
   {
    "shop": "cardcosmos",
