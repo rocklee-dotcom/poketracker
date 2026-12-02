@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01",
- "fetchedAt": "2026-12-01T22:59:03.716Z",
+ "date": "2026-12-02",
+ "fetchedAt": "2026-12-02T03:22:57.523Z",
  "shops": [
   {
    "id": "card-corner",
@@ -12,7 +12,6 @@
    "raw": 0,
    "displays": 0,
    "matched": 0,
-   "warning": "nur 0 Displays (vorher 173)",
    "seconds": 0
   },
   {
@@ -23,7 +22,7 @@
    "raw": 174,
    "displays": 119,
    "matched": 119,
-   "seconds": 26
+   "seconds": 30
   },
   {
    "id": "trader-online",
@@ -66,7 +65,6 @@
    "raw": 0,
    "displays": 0,
    "matched": 0,
-   "warning": "nur 0 Displays (vorher 4)",
    "seconds": 3
   },
   {
