@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
- "fetchedAt": "2026-12-03T04:08:50.609Z",
+ "date": "2026-12-04",
+ "fetchedAt": "2026-12-04T05:28:14.955Z",
  "shops": [
   {
    "id": "card-corner",
@@ -22,7 +22,7 @@
    "raw": 175,
    "displays": 120,
    "matched": 120,
-   "seconds": 36
+   "seconds": 20
   },
   {
    "id": "trader-online",
@@ -79,6 +79,20 @@
   }
  ],
  "offers": [
+  {
+   "shop": "gate-to-the-games",
+   "title": "Karmesin & Purpur Reisegefährten Display (36 Booster) (deutsch)",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Reisegefaehrten-Display-36-Booster-deutsch",
+   "price": 199.9,
+   "shipping": 6.49,
+   "total": 206.39,
+   "stock": "in",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 805579,
+   "cmName": "Journey Together Booster Box"
+  },
   {
    "shop": "gate-to-the-games",
    "title": "Mega-Entwicklung Delta Herrschaft Display (36 Booster) (deutsch)",
@@ -176,20 +190,6 @@
    "boosters": 36,
    "cmId": 818574,
    "cmName": "Destined Rivals Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
-   "title": "Karmesin & Purpur Reisegefährten Display (36 Booster) (deutsch)",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Reisegefaehrten-Display-36-Booster-deutsch",
-   "price": 219.9,
-   "shipping": 6.49,
-   "total": 226.39,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": 36,
-   "cmId": 805579,
-   "cmName": "Journey Together Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -2187,20 +2187,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - The Glory of Team Rocket Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-the-glory-of-team-rocket-display-jpn",
-   "price": 224.9,
-   "shipping": 4.99,
-   "total": 229.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 818039,
-   "cmName": "The Glory of Team Rocket Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 5 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-5-booster-box-chinesisch-sammler-edition",
    "price": 44.9,
@@ -2212,6 +2198,20 @@
    "boosters": 5,
    "cmId": 880331,
    "cmName": "CBB5C: Gem Pack Vol. 5 Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - The Glory of Team Rocket Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-the-glory-of-team-rocket-display-jpn",
+   "price": 224.9,
+   "shipping": 4.99,
+   "total": 229.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 818039,
+   "cmName": "The Glory of Team Rocket Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2243,6 +2243,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Chasing Glory CSV10C Jumbo Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-chasing-glory-csv10c-jumbo-booster-display-chinesisch",
+   "price": 44.9,
+   "shipping": 4.99,
+   "total": 49.89,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 895487,
+   "cmName": "CSV10C: Chasing Glory Together Jumbo Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Brilliant Illusions CSV8C Slim Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-brilliant-illusions-csv8c-slim-display-chinesisch",
    "price": 24.9,
@@ -2254,6 +2268,20 @@
    "boosters": null,
    "cmId": 873184,
    "cmName": "CSV8C: Brilliant Fantasy Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Gem Pack Vol. 3 Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-3-booster-box-chinesich-sammler-edition",
+   "price": 69.9,
+   "shipping": 4.99,
+   "total": 74.89,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": 3,
+   "cmId": 845908,
+   "cmName": "CBB3C: Gem Pack Vol. 3 Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2510,6 +2538,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Karmesin & Purpur: Ewige Rivalen 18er Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-karmesin-purpur-ewige-rivalen-18er-booster-display-de",
+   "price": 139.9,
+   "shipping": 4.99,
+   "total": 144.89,
+   "stock": "in",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": 18,
+   "cmId": 818575,
+   "cmName": "Destined Rivals Booster Box (18 Boosters)"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Scarlet ex 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-scarlet-ex-30er-display-japanisch",
    "price": 94.99,
@@ -2563,6 +2605,20 @@
    "boosters": 30,
    "cmId": 702933,
    "cmName": "Clay Burst Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Mega-Entwicklung Delta-Herrschaft ME06 Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-delta-herrschaft-me06-booster-display-deutsch",
+   "price": 199.9,
+   "shipping": 4.99,
+   "total": 204.89,
+   "stock": "in",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 903956,
+   "cmName": "Delta Reign Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2763,20 +2819,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Chasing Glory CSV10C Jumbo Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-chasing-glory-csv10c-jumbo-booster-display-chinesisch",
-   "price": 44.9,
-   "shipping": 4.99,
-   "total": 49.89,
-   "stock": "out",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 895487,
-   "cmName": "CSV10C: Chasing Glory Together Jumbo Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Ninja Spinner 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-ninja-spinner-30er-display-japanisch",
    "price": 79.9,
@@ -2816,20 +2858,6 @@
    "boosters": null,
    "cmId": 828353,
    "cmName": "Black Bolt JP Deluxe Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Gem Pack Vol. 3 Booster Box - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-3-booster-box-chinesich-sammler-edition",
-   "price": 69.9,
-   "shipping": 4.99,
-   "total": 74.89,
-   "stock": "out",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": 3,
-   "cmId": 845908,
-   "cmName": "CBB3C: Gem Pack Vol. 3 Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3226,20 +3254,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Karmesin & Purpur: Ewige Rivalen 18er Booster Display - DE",
-   "url": "https://cardcosmos.de/products/pokemon-karmesin-purpur-ewige-rivalen-18er-booster-display-de",
-   "price": 139.9,
-   "shipping": 4.99,
-   "total": 144.89,
-   "stock": "out",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": 18,
-   "cmId": 818575,
-   "cmName": "Destined Rivals Booster Box (18 Boosters)"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Mega-Entwicklung: Optimale Ordnung Booster Display - DE",
    "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-optimale-ordnung-booster-display-deutsch",
    "price": 199.99,
@@ -3475,20 +3489,6 @@
    "boosters": null,
    "cmId": 703156,
    "cmName": "Paldea Evolved Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Mega-Entwicklung Delta-Herrschaft ME06 Booster Display - DE",
-   "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-delta-herrschaft-me06-booster-display-deutsch",
-   "price": 199.9,
-   "shipping": 4.99,
-   "total": 204.89,
-   "stock": "out",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 903956,
-   "cmName": "Delta Reign Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -4248,20 +4248,6 @@
   },
   {
    "shop": "loco-tcg",
-   "title": "Pokémon Mega-Entwicklung Delta Herrschaft Display – Deutsch",
-   "url": "https://loco-tcg.de/produkt/pokemon-mega-entwicklung-delta-herrschaft-display-deutsch/",
-   "price": 159.99,
-   "shipping": 5.99,
-   "total": 165.98,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 903956,
-   "cmName": "Delta Reign Booster Box"
-  },
-  {
-   "shop": "loco-tcg",
    "title": "Pokémon 30th Celebration Booster Display – Chinesisch",
    "url": "https://loco-tcg.de/produkt/pokemon-30th-celebration-booster-display-chinesisch/",
    "price": 109.99,
@@ -4287,6 +4273,20 @@
    "boosters": null,
    "cmId": 885545,
    "cmName": "Pitch Black Booster Box"
+  },
+  {
+   "shop": "loco-tcg",
+   "title": "Pokémon Mega Entwicklung Display – DE",
+   "url": "https://loco-tcg.de/produkt/pokemon-mega-entwicklung-display-de/",
+   "price": 199.99,
+   "shipping": 5.99,
+   "total": 205.98,
+   "stock": "in",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 834832,
+   "cmName": "Mega Evolution Booster Box"
   },
   {
    "shop": "loco-tcg",
