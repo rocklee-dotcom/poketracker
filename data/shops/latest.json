@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "fetchedAt": "2026-12-06T13:50:50.445Z",
+ "date": "2026-12-07",
+ "fetchedAt": "2026-12-07T15:58:17.589Z",
  "shops": [
   {
    "id": "card-corner",
@@ -22,7 +22,7 @@
    "raw": 175,
    "displays": 120,
    "matched": 120,
-   "seconds": 26
+   "seconds": 24
   },
   {
    "id": "trader-online",
@@ -42,7 +42,7 @@
    "raw": 194,
    "displays": 137,
    "matched": 134,
-   "seconds": 2
+   "seconds": 1
   },
   {
    "id": "balucards",
@@ -2089,20 +2089,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Mega Dream EX Booster Display M2a - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-mega-dream-ex-display-japanisch",
-   "price": 109.9,
-   "shipping": 4.99,
-   "total": 114.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 858380,
-   "cmName": "MEGA Dream ex Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Abyss Eye 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-abyss-eye-30er-display-japanisch",
    "price": 69.9,
@@ -2114,20 +2100,6 @@
    "boosters": 30,
    "cmId": 883955,
    "cmName": "Abyss Eye Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Gem Pack Vol. 4 Booster Box - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-4-booster-box-chinesisch-sammler-edition",
-   "price": 29.85,
-   "shipping": 4.99,
-   "total": 34.84,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": 4,
-   "cmId": 866295,
-   "cmName": "CBB4C: Gem Pack Vol. 4 Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2187,20 +2159,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Mega Brave 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
-   "price": 64.9,
-   "shipping": 4.99,
-   "total": 69.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 831326,
-   "cmName": "Mega Brave Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 6 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-6-booster-box-chinesisch",
    "price": 24.9,
@@ -2229,6 +2187,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Gem Pack Vol. 7 Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-7-booster-box-chinesich",
+   "price": 36.9,
+   "shipping": 4.99,
+   "total": 41.89,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": 7,
+   "cmId": 918517,
+   "cmName": "CBB7C: Gem Pack Vol. 7 Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 5 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-5-booster-box-chinesisch-sammler-edition",
    "price": 44.9,
@@ -2240,20 +2212,6 @@
    "boosters": 5,
    "cmId": 880331,
    "cmName": "CBB5C: Gem Pack Vol. 5 Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Gem Pack Vol. 7 Booster Box - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-7-booster-box-chinesich",
-   "price": 34.9,
-   "shipping": 4.99,
-   "total": 39.89,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": 7,
-   "cmId": 918517,
-   "cmName": "CBB7C: Gem Pack Vol. 7 Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2355,20 +2313,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Aura Seeker M7 Booster Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-japanisch",
-   "price": 74.9,
-   "shipping": 4.99,
-   "total": 79.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918805,
-   "cmName": "Aura Seeker Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Blade Awakening Slim Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-blade-awakening-slim-booster-box-chinesisch",
    "price": 22.9,
@@ -2411,20 +2355,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Night Wanderer 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-night-wanderer-30er-display-japanisch",
-   "price": 94.99,
-   "shipping": 4.99,
-   "total": 99.98,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 769158,
-   "cmName": "Night Wanderer Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Dark Crystal Blaze Jumbo Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-dark-crystal-blaze-jumbo-booster-box-chinesisch",
    "price": 44.9,
@@ -2439,6 +2369,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Night Wanderer 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-night-wanderer-30er-display-japanisch",
+   "price": 94.99,
+   "shipping": 4.99,
+   "total": 99.98,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 769158,
+   "cmName": "Night Wanderer Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Super Electric Breaker 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-super-electric-breaker-30er-display-jpn",
    "price": 249.9,
@@ -2450,20 +2394,6 @@
    "boosters": 30,
    "cmId": 789976,
    "cmName": "Super Electric Breaker Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Wild Force 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-wild-force-30er-display-japanisch",
-   "price": 109.99,
-   "shipping": 4.99,
-   "total": 114.98,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 749455,
-   "cmName": "Wild Force Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2591,20 +2521,6 @@
    "boosters": 30,
    "cmId": 726556,
    "cmName": "Raging Surf Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Karmesin & Purpur: Ewige Rivalen 18er Booster Display - DE",
-   "url": "https://cardcosmos.de/products/pokemon-karmesin-purpur-ewige-rivalen-18er-booster-display-de",
-   "price": 139.9,
-   "shipping": 4.99,
-   "total": 144.89,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": 18,
-   "cmId": 818575,
-   "cmName": "Destined Rivals Booster Box (18 Boosters)"
   },
   {
    "shop": "cardcosmos",
@@ -2748,6 +2664,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Mega Dream EX Booster Display M2a - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-mega-dream-ex-display-japanisch",
+   "price": 109.9,
+   "shipping": 4.99,
+   "total": 114.89,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 858380,
+   "cmName": "MEGA Dream ex Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - 30th Anniversary Celebration Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-30th-anniversary-celebration-booster-display-chn",
    "price": 89.9,
@@ -2760,6 +2690,20 @@
    "cmId": null,
    "cmName": null,
    "reason": "kein passendes Set"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Gem Pack Vol. 4 Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-4-booster-box-chinesisch-sammler-edition",
+   "price": 29.85,
+   "shipping": 4.99,
+   "total": 34.84,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": 4,
+   "cmId": 866295,
+   "cmName": "CBB4C: Gem Pack Vol. 4 Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2802,6 +2746,20 @@
    "boosters": null,
    "cmId": 823793,
    "cmName": "White Flare JP Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Mega Brave 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
+   "price": 64.9,
+   "shipping": 4.99,
+   "total": 69.89,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 831326,
+   "cmName": "Mega Brave Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2903,6 +2861,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Aura Seeker M7 Booster Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-japanisch",
+   "price": 74.9,
+   "shipping": 4.99,
+   "total": 79.89,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918805,
+   "cmName": "Aura Seeker Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - 151 20er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-151-20er-display-japanisch",
    "price": 429.9,
@@ -2998,6 +2970,20 @@
    "boosters": 30,
    "cmId": 810652,
    "cmName": "Heat Wave Arena Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Wild Force 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-wild-force-30er-display-japanisch",
+   "price": 109.99,
+   "shipping": 4.99,
+   "total": 114.98,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 749455,
+   "cmName": "Wild Force Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3138,6 +3124,20 @@
    "boosters": null,
    "cmId": 750403,
    "cmName": "Temporal Forces Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Karmesin & Purpur: Ewige Rivalen 18er Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-karmesin-purpur-ewige-rivalen-18er-booster-display-de",
+   "price": 139.9,
+   "shipping": 4.99,
+   "total": 144.89,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": 18,
+   "cmId": 818575,
+   "cmName": "Destined Rivals Booster Box (18 Boosters)"
   },
   {
    "shop": "cardcosmos",
