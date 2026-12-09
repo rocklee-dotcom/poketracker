@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "fetchedAt": "2026-12-08T15:48:00.300Z",
+ "date": "2026-12-09",
+ "fetchedAt": "2026-12-09T18:15:01.644Z",
  "shops": [
   {
    "id": "card-corner",
@@ -22,7 +22,7 @@
    "raw": 175,
    "displays": 120,
    "matched": 120,
-   "seconds": 25
+   "seconds": 23
   },
   {
    "id": "trader-online",
@@ -42,7 +42,7 @@
    "raw": 194,
    "displays": 137,
    "matched": 134,
-   "seconds": 1
+   "seconds": 2
   },
   {
    "id": "balucards",
@@ -52,7 +52,7 @@
    "raw": 21,
    "displays": 16,
    "matched": 16,
-   "seconds": 3
+   "seconds": 2
   },
   {
    "id": "tcg-24",
@@ -1906,9 +1906,9 @@
    "shop": "trader-online",
    "title": "Gem Pack Vol. 6 - Booster-Display (18 Booster) - chinesisch",
    "url": "https://trader-online.de/pokemon/displays-boxen/booster-displays/gem-pack-vol-6-booster-display-18-booster-chinesisch.html",
-   "price": 29.99,
+   "price": 39.99,
    "shipping": 6.99,
-   "total": 36.98,
+   "total": 46.98,
    "stock": "in",
    "lang": "cn",
    "langSource": "titel",
@@ -1976,9 +1976,9 @@
    "shop": "trader-online",
    "title": "Gem Pack Vol. 5 - Booster-Display (18 Booster) - chinesisch",
    "url": "https://trader-online.de/pokemon/displays-boxen/booster-displays/gem-pack-vol-5-booster-display-5-booster-chinesisch.html",
-   "price": 39.99,
+   "price": 44.99,
    "shipping": 6.99,
-   "total": 46.98,
+   "total": 51.98,
    "stock": "in",
    "lang": "cn",
    "langSource": "titel",
@@ -2086,6 +2086,21 @@
    "boosters": 36,
    "cmId": 703156,
    "cmName": "Paldea Evolved Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - 30th Anniversary Celebration Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-30th-anniversary-celebration-booster-display-chn",
+   "price": 89.9,
+   "shipping": 4.99,
+   "total": 94.89,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": null,
+   "boosters": null,
+   "cmId": null,
+   "cmName": null,
+   "reason": "kein passendes Set"
   },
   {
    "shop": "cardcosmos",
@@ -2719,21 +2734,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - 30th Anniversary Celebration Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-30th-anniversary-celebration-booster-display-chn",
-   "price": 89.9,
-   "shipping": 4.99,
-   "total": 94.89,
-   "stock": "out",
-   "lang": "cn",
-   "langSource": null,
-   "boosters": null,
-   "cmId": null,
-   "cmName": null,
-   "reason": "kein passendes Set"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 4 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-4-booster-box-chinesisch-sammler-edition",
    "price": 29.85,
@@ -2986,20 +2986,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - White Flare CSV10.6C Slim Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-white-flare-csv10-6c-slim-booster-display-chinesisch",
-   "price": 34.9,
-   "shipping": 4.99,
-   "total": 39.89,
-   "stock": "out",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918521,
-   "cmName": "CSV10.6C: White Flare S-Ch Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Black Bolt CSV10.5C Slim Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-black-bolt-csv10-5c-slim-booster-display-chinesisch",
    "price": 34.9,
@@ -3011,6 +2997,20 @@
    "boosters": null,
    "cmId": 918518,
    "cmName": "CSV10.5C: Black Bolt S-Ch Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - White Flare CSV10.6C Slim Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-white-flare-csv10-6c-slim-booster-display-chinesisch",
+   "price": 34.9,
+   "shipping": 4.99,
+   "total": 39.89,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918521,
+   "cmName": "CSV10.6C: White Flare S-Ch Booster Box"
   },
   {
    "shop": "cardcosmos",
