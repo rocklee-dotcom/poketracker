@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "fetchedAt": "2026-12-10T20:00:37.625Z",
+ "date": "2026-12-11",
+ "fetchedAt": "2026-12-11T21:14:08.226Z",
  "shops": [
   {
    "id": "card-corner",
@@ -22,7 +22,7 @@
    "raw": 175,
    "displays": 120,
    "matched": 120,
-   "seconds": 23
+   "seconds": 27
   },
   {
    "id": "trader-online",
@@ -39,9 +39,9 @@
    "name": "Cardcosmos",
    "ok": true,
    "errors": [],
-   "raw": 194,
-   "displays": 137,
-   "matched": 134,
+   "raw": 197,
+   "displays": 139,
+   "matched": 136,
    "seconds": 2
   },
   {
@@ -386,20 +386,6 @@
    "boosters": 36,
    "cmId": 728718,
    "cmName": "Paradox Rift Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
-   "title": "Karmesin & Purpur Obsidian Flammen Display (36 Booster) (deutsch)",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Obsidian-Flammen-Display-36-Booster-deutsch",
-   "price": 279.9,
-   "shipping": 6.49,
-   "total": 286.39,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": 36,
-   "cmId": 715465,
-   "cmName": "Obsidian Flames Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -808,6 +794,20 @@
    "boosters": 36,
    "cmId": 728718,
    "cmName": "Paradox Rift Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Karmesin & Purpur Obsidian Flammen Display (36 Booster) (deutsch)",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Obsidian-Flammen-Display-36-Booster-deutsch",
+   "price": 279.9,
+   "shipping": 6.49,
+   "total": 286.39,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 715465,
+   "cmName": "Obsidian Flames Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -2328,20 +2328,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Gem Pack Vol. 3 Booster Box - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-3-booster-box-chinesich-sammler-edition",
-   "price": 69.9,
-   "shipping": 4.99,
-   "total": 74.89,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": 3,
-   "cmId": 845908,
-   "cmName": "CBB3C: Gem Pack Vol. 3 Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Aura Seeker M7 Booster Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-japanisch",
    "price": 74.9,
@@ -2353,6 +2339,20 @@
    "boosters": null,
    "cmId": 918805,
    "cmName": "Aura Seeker Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Gem Pack Vol. 3 Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-3-booster-box-chinesich-sammler-edition",
+   "price": 69.9,
+   "shipping": 4.99,
+   "total": 74.89,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": 3,
+   "cmId": 845908,
+   "cmName": "CBB3C: Gem Pack Vol. 3 Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2384,20 +2384,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Stellar Miracle 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-stellar-miracle-30er-display-japanisch",
-   "price": 94.9,
-   "shipping": 4.99,
-   "total": 99.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 773318,
-   "cmName": "Stellar Miracle Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 2 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-2-booster-box-chinesisch-sammler-edition",
    "price": 69.9,
@@ -2409,6 +2395,20 @@
    "boosters": 2,
    "cmId": 821700,
    "cmName": "CBB2C: Gem Pack Vol. 2 Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Stellar Miracle 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-stellar-miracle-30er-display-japanisch",
+   "price": 94.9,
+   "shipping": 4.99,
+   "total": 99.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 773318,
+   "cmName": "Stellar Miracle Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2521,6 +2521,21 @@
    "boosters": 30,
    "cmId": 749456,
    "cmName": "Cyber Judge Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - 30th Anniversary Celebration Booster Display - TCHN",
+   "url": "https://cardcosmos.de/products/pokemon-30th-anniversary-celebration-booster-display-traditional-chinese-traditionelles-chinesisch",
+   "price": 119.9,
+   "shipping": 4.99,
+   "total": 124.89,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": null,
+   "boosters": null,
+   "cmId": null,
+   "cmName": null,
+   "reason": "kein passendes Set"
   },
   {
    "shop": "cardcosmos",
@@ -2664,6 +2679,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Mega Evolution Delta Reign Booster Display - EN",
+   "url": "https://cardcosmos.de/products/pokemon-mega-evolution-delta-reign-booster-display-englisch",
+   "price": 229.9,
+   "shipping": 4.99,
+   "total": 234.89,
+   "stock": "in",
+   "lang": "en",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 903956,
+   "cmName": "Delta Reign Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Mega Evolution Pitch Black Booster Display - EN",
    "url": "https://cardcosmos.de/products/pokemon-mega-evolution-pitch-black-booster-display-englisch",
    "price": 219.9,
@@ -2692,20 +2721,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Mega Evolution Delta Reign Booster Display - EN",
-   "url": "https://cardcosmos.de/products/pokemon-mega-evolution-delta-reign-booster-display-englisch",
-   "price": 229.9,
-   "shipping": 4.99,
-   "total": 234.89,
-   "stock": "in",
-   "lang": "en",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 903956,
-   "cmName": "Delta Reign Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Super Electric Breaker Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-super-electric-breaker-display-japanisch",
    "price": 199.9,
@@ -2717,6 +2732,20 @@
    "boosters": null,
    "cmId": 789976,
    "cmName": "Super Electric Breaker Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Abyss Eye 30er Display (Ohne Folie) - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-abyss-eye-30er-display-noshrink-japanisch",
+   "price": 72.9,
+   "shipping": 4.99,
+   "total": 77.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 883955,
+   "cmName": "Abyss Eye Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3011,21 +3040,6 @@
    "boosters": null,
    "cmId": 918521,
    "cmName": "CSV10.6C: White Flare S-Ch Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - 30th Anniversary Celebration Booster Display - TCHN",
-   "url": "https://cardcosmos.de/products/pokemon-30th-anniversary-celebration-booster-display-traditional-chinese-traditionelles-chinesisch",
-   "price": 119.9,
-   "shipping": 4.99,
-   "total": 124.89,
-   "stock": "out",
-   "lang": "cn",
-   "langSource": null,
-   "boosters": null,
-   "cmId": null,
-   "cmName": null,
-   "reason": "kein passendes Set"
   },
   {
    "shop": "cardcosmos",
@@ -3853,6 +3867,20 @@
    "boosters": null,
    "cmId": 494509,
    "cmName": "Vivid Voltage Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Aura Seeker M7 Booster Display (Ohne Folie) - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-ohne-folie-japanisch",
+   "price": null,
+   "shipping": null,
+   "total": null,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918805,
+   "cmName": "Aura Seeker Booster Box"
   },
   {
    "shop": "cardcosmos",
