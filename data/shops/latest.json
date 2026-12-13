@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "fetchedAt": "2026-12-12T19:58:15.774Z",
+ "date": "2026-12-13",
+ "fetchedAt": "2026-12-13T19:23:31.770Z",
  "shops": [
   {
    "id": "card-corner",
@@ -22,7 +22,7 @@
    "raw": 175,
    "displays": 120,
    "matched": 120,
-   "seconds": 21
+   "seconds": 22
   },
   {
    "id": "trader-online",
@@ -42,7 +42,7 @@
    "raw": 197,
    "displays": 139,
    "matched": 136,
-   "seconds": 2
+   "seconds": 1
   },
   {
    "id": "balucards",
@@ -2286,20 +2286,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - True Mystery CSV6C Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-true-mystery-csv6c-booster-display-chinesisch",
-   "price": 24.99,
-   "shipping": 4.99,
-   "total": 29.98,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 855582,
-   "cmName": "CSV6C: True Mystery Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Chasing Glory CSV10C Jumbo Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-chasing-glory-csv10c-jumbo-booster-display-chinesisch",
    "price": 44.9,
@@ -2311,6 +2297,20 @@
    "boosters": null,
    "cmId": 895487,
    "cmName": "CSV10C: Chasing Glory Together Jumbo Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - True Mystery CSV6C Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-true-mystery-csv6c-booster-display-chinesisch",
+   "price": 24.99,
+   "shipping": 4.99,
+   "total": 29.98,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 855582,
+   "cmName": "CSV6C: True Mystery Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2339,20 +2339,6 @@
    "boosters": null,
    "cmId": 873184,
    "cmName": "CSV8C: Brilliant Fantasy Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Gem Pack Vol. 3 Booster Box - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-3-booster-box-chinesich-sammler-edition",
-   "price": 69.9,
-   "shipping": 4.99,
-   "total": 74.89,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": 3,
-   "cmId": 845908,
-   "cmName": "CBB3C: Gem Pack Vol. 3 Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2833,6 +2819,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Gem Pack Vol. 3 Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-3-booster-box-chinesich-sammler-edition",
+   "price": 69.9,
+   "shipping": 4.99,
+   "total": 74.89,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": 3,
+   "cmId": 845908,
+   "cmName": "CBB3C: Gem Pack Vol. 3 Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Black Bolt Deluxe Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-black-bolt-deluxe-display-jpn",
    "price": 229.99,
@@ -3001,20 +3001,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Black Bolt CSV10.5C Slim Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-black-bolt-csv10-5c-slim-booster-display-chinesisch",
-   "price": 34.9,
-   "shipping": 4.99,
-   "total": 39.89,
-   "stock": "out",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918518,
-   "cmName": "CSV10.5C: Black Bolt S-Ch Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - White Flare CSV10.6C Slim Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-white-flare-csv10-6c-slim-booster-display-chinesisch",
    "price": 34.9,
@@ -3026,6 +3012,20 @@
    "boosters": null,
    "cmId": 918521,
    "cmName": "CSV10.6C: White Flare S-Ch Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Black Bolt CSV10.5C Slim Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-black-bolt-csv10-5c-slim-booster-display-chinesisch",
+   "price": 34.9,
+   "shipping": 4.99,
+   "total": 39.89,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918518,
+   "cmName": "CSV10.5C: Black Bolt S-Ch Booster Box"
   },
   {
    "shop": "cardcosmos",
