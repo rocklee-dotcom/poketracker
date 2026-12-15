@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "fetchedAt": "2026-12-14T21:25:00.291Z",
+ "date": "2026-12-15",
+ "fetchedAt": "2026-12-15T02:30:52.769Z",
  "shops": [
   {
    "id": "card-corner",
@@ -22,7 +22,7 @@
    "raw": 175,
    "displays": 120,
    "matched": 120,
-   "seconds": 47
+   "seconds": 45
   },
   {
    "id": "trader-online",
@@ -42,7 +42,7 @@
    "raw": 197,
    "displays": 139,
    "matched": 136,
-   "seconds": 1
+   "seconds": 2
   },
   {
    "id": "balucards",
