@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "fetchedAt": "2026-12-15T02:30:52.769Z",
+ "date": "2026-12-16",
+ "fetchedAt": "2026-12-16T00:38:30.374Z",
  "shops": [
   {
    "id": "card-corner",
@@ -22,7 +22,7 @@
    "raw": 175,
    "displays": 120,
    "matched": 120,
-   "seconds": 45
+   "seconds": 16
   },
   {
    "id": "trader-online",
@@ -42,7 +42,7 @@
    "raw": 197,
    "displays": 139,
    "matched": 136,
-   "seconds": 2
+   "seconds": 1
   },
   {
    "id": "balucards",
@@ -2230,20 +2230,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Chasing Glory CSV10C Slim Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-chasing-glory-csv10c-slim-booster-display-chinesisch",
-   "price": 24.9,
-   "shipping": 4.99,
-   "total": 29.89,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 895486,
-   "cmName": "CSV10C: Chasing Glory Together Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 7 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-7-booster-box-chinesich",
    "price": 36.9,
@@ -2255,6 +2241,20 @@
    "boosters": 7,
    "cmId": 918517,
    "cmName": "CBB7C: Gem Pack Vol. 7 Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Chasing Glory CSV10C Slim Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-chasing-glory-csv10c-slim-booster-display-chinesisch",
+   "price": 24.9,
+   "shipping": 4.99,
+   "total": 29.89,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 895486,
+   "cmName": "CSV10C: Chasing Glory Together Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2370,20 +2370,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Stellar Miracle 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-stellar-miracle-30er-display-japanisch",
-   "price": 94.9,
-   "shipping": 4.99,
-   "total": 99.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 773318,
-   "cmName": "Stellar Miracle Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Battle Partners 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-battle-partners-30er-display-jpn",
    "price": 84.9,
@@ -2395,6 +2381,20 @@
    "boosters": 30,
    "cmId": 804827,
    "cmName": "Battle Partners Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Stellar Miracle 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-stellar-miracle-30er-display-japanisch",
+   "price": 94.9,
+   "shipping": 4.99,
+   "total": 99.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 773318,
+   "cmName": "Stellar Miracle Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2493,21 +2493,6 @@
    "boosters": 30,
    "cmId": 749456,
    "cmName": "Cyber Judge Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - 30th Anniversary Celebration Booster Display - TCHN",
-   "url": "https://cardcosmos.de/products/pokemon-30th-anniversary-celebration-booster-display-traditional-chinese-traditionelles-chinesisch",
-   "price": 119.9,
-   "shipping": 4.99,
-   "total": 124.89,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": null,
-   "boosters": null,
-   "cmId": null,
-   "cmName": null,
-   "reason": "kein passendes Set"
   },
   {
    "shop": "cardcosmos",
@@ -2665,20 +2650,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Super Electric Breaker Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-super-electric-breaker-display-japanisch",
-   "price": 199.9,
-   "shipping": 4.99,
-   "total": 204.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 789976,
-   "cmName": "Super Electric Breaker Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Abyss Eye 30er Display (Ohne Folie) - JPN",
    "url": "https://cardcosmos.de/products/pokemon-abyss-eye-30er-display-noshrink-japanisch",
    "price": 72.9,
@@ -2690,6 +2661,20 @@
    "boosters": 30,
    "cmId": 883955,
    "cmName": "Abyss Eye Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Super Electric Breaker Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-super-electric-breaker-display-japanisch",
+   "price": 199.9,
+   "shipping": 4.99,
+   "total": 204.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 789976,
+   "cmName": "Super Electric Breaker Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3012,6 +2997,21 @@
    "boosters": null,
    "cmId": 918518,
    "cmName": "CSV10.5C: Black Bolt S-Ch Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - 30th Anniversary Celebration Booster Display - TCHN",
+   "url": "https://cardcosmos.de/products/pokemon-30th-anniversary-celebration-booster-display-traditional-chinese-traditionelles-chinesisch",
+   "price": 119.9,
+   "shipping": 4.99,
+   "total": 124.89,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": null,
+   "boosters": null,
+   "cmId": null,
+   "cmName": null,
+   "reason": "kein passendes Set"
   },
   {
    "shop": "cardcosmos",
