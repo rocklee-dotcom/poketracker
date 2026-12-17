@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "fetchedAt": "2026-12-16T00:38:30.374Z",
+ "date": "2026-12-17",
+ "fetchedAt": "2026-12-17T11:11:25.675Z",
  "shops": [
   {
    "id": "card-corner",
@@ -39,9 +39,9 @@
    "name": "Cardcosmos",
    "ok": true,
    "errors": [],
-   "raw": 197,
-   "displays": 139,
-   "matched": 136,
+   "raw": 196,
+   "displays": 141,
+   "matched": 138,
    "seconds": 1
   },
   {
@@ -81,20 +81,6 @@
  "offers": [
   {
    "shop": "gate-to-the-games",
-   "title": "Mega-Entwicklung Flinke Fäuste Display (36 Booster) (deutsch) VORVERKAUF",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Entwicklung-Flinke-Faeuste-Display-36-Booster-deutsch",
-   "price": 199.9,
-   "shipping": 6.49,
-   "total": 206.39,
-   "stock": "preorder",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": 36,
-   "cmId": 924659,
-   "cmName": "Flowing Fists Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
    "title": "Karmesin & Purpur Reisegefährten Enhanced Display (36 Booster) (deutsch)",
    "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Karmesin-Purpur-Reisegefaehrten-Enhanced-Display-36-Booster-deutsch",
    "price": 399.9,
@@ -109,20 +95,6 @@
   },
   {
    "shop": "gate-to-the-games",
-   "title": "Mega Evolution Delta Reign Display (36 Booster) (englisch)",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Evolution-Delta-Reign-Display-36-Booster-englisch",
-   "price": 219.9,
-   "shipping": 6.49,
-   "total": 226.39,
-   "stock": "in",
-   "lang": "en",
-   "langSource": "titel",
-   "boosters": 36,
-   "cmId": 903956,
-   "cmName": "Delta Reign Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
    "title": "Scarlet & Violet Journey Together Enhanced Display (36 Booster) (englisch)",
    "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Scarlet-Violet-Journey-Together-Enhanced-Display-36-Booster-englisch",
    "price": 399.9,
@@ -134,6 +106,34 @@
    "boosters": 36,
    "cmId": 805580,
    "cmName": "Journey Together Enhanced Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Mega-Entwicklung Flinke Fäuste Display (36 Booster) (deutsch) VORVERKAUF",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Entwicklung-Flinke-Faeuste-Display-36-Booster-deutsch",
+   "price": 199.9,
+   "shipping": 6.49,
+   "total": 206.39,
+   "stock": "preorder",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 924659,
+   "cmName": "Flowing Fists Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Mega Evolution Delta Reign Display (36 Booster) (englisch)",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Evolution-Delta-Reign-Display-36-Booster-englisch",
+   "price": 219.9,
+   "shipping": 6.49,
+   "total": 226.39,
+   "stock": "in",
+   "lang": "en",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 903956,
+   "cmName": "Delta Reign Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -2148,9 +2148,9 @@
    "shop": "cardcosmos",
    "title": "Pokémon - Mega Symphonia 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-mega-symphonia-30er-display-japanisch",
-   "price": 59.9,
+   "price": 54.9,
    "shipping": 4.99,
-   "total": 64.89,
+   "total": 59.89,
    "stock": "in",
    "lang": "jp",
    "langSource": "titel",
@@ -2171,20 +2171,6 @@
    "boosters": null,
    "cmId": 885520,
    "cmName": "CSV9C: Stellar Crystal Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Mega Inferno X 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-mega-inferno-x-display-japanisch",
-   "price": 169.9,
-   "shipping": 4.99,
-   "total": 174.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 845910,
-   "cmName": "Inferno X Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2367,6 +2353,20 @@
    "boosters": null,
    "cmId": 828354,
    "cmName": "White Flare JP Deluxe Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Gem Pack Vol. 2 Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-2-booster-box-chinesisch-sammler-edition",
+   "price": 69.9,
+   "shipping": 4.99,
+   "total": 74.89,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": 2,
+   "cmId": 821700,
+   "cmName": "CBB2C: Gem Pack Vol. 2 Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2566,20 +2566,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Ewige Rivalen Booster Display - DE",
-   "url": "https://cardcosmos.de/products/pokemon-ewige-rivalen-booster-display-deutsch",
-   "price": 319.9,
-   "shipping": 4.99,
-   "total": 324.89,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 818574,
-   "cmName": "Destined Rivals Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Clay Burst 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-clay-burst-30er-display-japanisch",
    "price": 119.99,
@@ -2689,6 +2675,20 @@
    "boosters": null,
    "cmId": 858380,
    "cmName": "MEGA Dream ex Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Mega Inferno X 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-mega-inferno-x-display-japanisch",
+   "price": 169.9,
+   "shipping": 4.99,
+   "total": 174.89,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 845910,
+   "cmName": "Inferno X Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2843,20 +2843,6 @@
    "boosters": null,
    "cmId": 780122,
    "cmName": "CS3aC: Primordial Arts - Overgrow Jumbo Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Gem Pack Vol. 2 Booster Box - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-2-booster-box-chinesisch-sammler-edition",
-   "price": 69.9,
-   "shipping": 4.99,
-   "total": 74.89,
-   "stock": "out",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": 2,
-   "cmId": 821700,
-   "cmName": "CBB2C: Gem Pack Vol. 2 Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3279,6 +3265,20 @@
    "boosters": null,
    "cmId": 865408,
    "cmName": "Perfect Order Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Ewige Rivalen Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-ewige-rivalen-booster-display-deutsch",
+   "price": 319.9,
+   "shipping": 4.99,
+   "total": 324.89,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 818574,
+   "cmName": "Destined Rivals Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3867,6 +3867,34 @@
    "boosters": null,
    "cmId": 494509,
    "cmName": "Vivid Voltage Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - White Flare Jumbo Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-white-flare-jumbo-booster-box-chinesisch",
+   "price": null,
+   "shipping": null,
+   "total": null,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918520,
+   "cmName": "CSV10.6C: White Flare S-Ch Jumbo Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Black Bolt Jumbo Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-black-bolt-jumbo-booster-display-chinesisch",
+   "price": null,
+   "shipping": null,
+   "total": null,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918519,
+   "cmName": "CSV10.5C: Black Bolt S-Ch Jumbo Booster Box"
   },
   {
    "shop": "cardcosmos",
