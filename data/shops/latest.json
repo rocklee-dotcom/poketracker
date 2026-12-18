@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "fetchedAt": "2026-12-17T11:11:25.675Z",
+ "date": "2026-12-18",
+ "fetchedAt": "2026-12-18T10:43:29.752Z",
  "shops": [
   {
    "id": "card-corner",
@@ -19,9 +19,9 @@
    "name": "Gate to the Games",
    "ok": true,
    "errors": [],
-   "raw": 175,
-   "displays": 120,
-   "matched": 120,
+   "raw": 176,
+   "displays": 121,
+   "matched": 121,
    "seconds": 16
   },
   {
@@ -42,7 +42,7 @@
    "raw": 196,
    "displays": 141,
    "matched": 138,
-   "seconds": 1
+   "seconds": 2
   },
   {
    "id": "balucards",
@@ -340,6 +340,20 @@
    "total": 406.39,
    "stock": "in",
    "lang": "de",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 776325,
+   "cmName": "Stellar Crown Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Scarlet & Violet Stellar Crown Display (36 Booster) (englisch)",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Scarlet-Violet-Stellar-Crown-Display-36-Booster-englisch",
+   "price": 349.9,
+   "shipping": 6.49,
+   "total": 356.39,
+   "stock": "in",
+   "lang": "en",
    "langSource": "titel",
    "boosters": 36,
    "cmId": 776325,
@@ -2342,20 +2356,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - White Flare Deluxe Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-white-flare-deluxe-display-japanisch",
-   "price": 219.99,
-   "shipping": 4.99,
-   "total": 224.98,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 828354,
-   "cmName": "White Flare JP Deluxe Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 2 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-2-booster-box-chinesisch-sammler-edition",
    "price": 69.9,
@@ -2367,6 +2367,20 @@
    "boosters": 2,
    "cmId": 821700,
    "cmName": "CBB2C: Gem Pack Vol. 2 Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - White Flare Deluxe Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-white-flare-deluxe-display-japanisch",
+   "price": 219.99,
+   "shipping": 4.99,
+   "total": 224.98,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 828354,
+   "cmName": "White Flare JP Deluxe Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3254,20 +3268,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Mega-Entwicklung: Optimale Ordnung Booster Display - DE",
-   "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-optimale-ordnung-booster-display-deutsch",
-   "price": 199.99,
-   "shipping": 4.99,
-   "total": 204.98,
-   "stock": "out",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 865408,
-   "cmName": "Perfect Order Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Ewige Rivalen Booster Display - DE",
    "url": "https://cardcosmos.de/products/pokemon-ewige-rivalen-booster-display-deutsch",
    "price": 319.9,
@@ -3279,6 +3279,20 @@
    "boosters": null,
    "cmId": 818574,
    "cmName": "Destined Rivals Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Mega-Entwicklung: Optimale Ordnung Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-optimale-ordnung-booster-display-deutsch",
+   "price": 199.99,
+   "shipping": 4.99,
+   "total": 204.98,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 865408,
+   "cmName": "Perfect Order Booster Box"
   },
   {
    "shop": "cardcosmos",
