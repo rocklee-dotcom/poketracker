@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "fetchedAt": "2026-12-18T10:43:29.752Z",
+ "date": "2026-12-19",
+ "fetchedAt": "2026-12-19T10:15:16.208Z",
  "shops": [
   {
    "id": "card-corner",
@@ -39,10 +39,10 @@
    "name": "Cardcosmos",
    "ok": true,
    "errors": [],
-   "raw": 196,
-   "displays": 141,
-   "matched": 138,
-   "seconds": 2
+   "raw": 199,
+   "displays": 144,
+   "matched": 140,
+   "seconds": 1
   },
   {
    "id": "balucards",
@@ -2146,7 +2146,7 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Storm Emeralda 30er Display - JPN",
+   "title": "Pokémon - Storm Emerald 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-storm-emerald-30er-display-japanisch",
    "price": 69.9,
    "shipping": 4.99,
@@ -2202,20 +2202,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Nihil Zero 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-nihil-zero-display-japanisch",
-   "price": 69.9,
-   "shipping": 4.99,
-   "total": 74.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 864283,
-   "cmName": "Nihil Zero Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 6 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-6-booster-box-chinesisch",
    "price": 24.9,
@@ -2227,6 +2213,20 @@
    "boosters": 6,
    "cmId": 898585,
    "cmName": "CBB6C: Gem Pack Vol. 6 Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Nihil Zero 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-nihil-zero-display-japanisch",
+   "price": 69.9,
+   "shipping": 4.99,
+   "total": 74.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 864283,
+   "cmName": "Nihil Zero Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2339,6 +2339,20 @@
    "boosters": null,
    "cmId": 873184,
    "cmName": "CSV8C: Brilliant Fantasy Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Aura Seeker M7 Booster Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-japanisch",
+   "price": 69.9,
+   "shipping": 4.99,
+   "total": 74.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918805,
+   "cmName": "Aura Seeker Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2608,6 +2622,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Mega-Entwicklung Delta-Herrschaft ME06 Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-delta-herrschaft-me06-booster-display-deutsch",
+   "price": 199.9,
+   "shipping": 4.99,
+   "total": 204.89,
+   "stock": "in",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 903956,
+   "cmName": "Delta Reign Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Verlorener Ursprung Booster Display - DE",
    "url": "https://cardcosmos.de/products/pokemon-verlorener-ursprung-booster-display-deutsch",
    "price": 429.9,
@@ -2675,6 +2703,20 @@
    "boosters": null,
    "cmId": 789976,
    "cmName": "Super Electric Breaker Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Aura Seeker M7 Booster Display (Ohne Folie) - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-ohne-folie-japanisch",
+   "price": null,
+   "shipping": null,
+   "total": null,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918805,
+   "cmName": "Aura Seeker Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2776,20 +2818,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Aura Seeker M7 Booster Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-japanisch",
-   "price": 74.9,
-   "shipping": 4.99,
-   "total": 79.89,
-   "stock": "out",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918805,
-   "cmName": "Aura Seeker Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 3 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-3-booster-box-chinesich-sammler-edition",
    "price": 69.9,
@@ -2804,20 +2832,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Black Bolt Deluxe Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-black-bolt-deluxe-display-jpn",
-   "price": 229.99,
-   "shipping": 4.99,
-   "total": 234.98,
-   "stock": "out",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 828353,
-   "cmName": "Black Bolt JP Deluxe Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Dark Crystal Blaze Slim Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-dark-crystal-blaze-slim-booster-box-chinesisch",
    "price": 26.9,
@@ -2829,6 +2843,20 @@
    "boosters": null,
    "cmId": 840065,
    "cmName": "CSV5C: Dark Crystal Blaze Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Black Bolt Deluxe Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-black-bolt-deluxe-display-jpn",
+   "price": 229.99,
+   "shipping": 4.99,
+   "total": 234.98,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 828353,
+   "cmName": "Black Bolt JP Deluxe Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3225,7 +3253,7 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Storm Emeralda M6F Booster Display - CHN",
+   "title": "Pokémon - Storm Emerald M6F Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-storm-emeralda-m6f-booster-display-chinesisch",
    "price": 89.9,
    "shipping": 4.99,
@@ -3408,6 +3436,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Collect 151 Hope Jumbo Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-collect-151-hope-jumbo-booster-box-chn",
+   "price": 116.99,
+   "shipping": 4.99,
+   "total": 121.98,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 819064,
+   "cmName": "151C: Collect 151 Hope Jumbo Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Paradigm Trigger Booster Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-paradigm-trigger-booster-display-japanisch",
    "price": 124.99,
@@ -3419,20 +3461,6 @@
    "boosters": null,
    "cmId": 675864,
    "cmName": "Paradigm Trigger Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Mega-Entwicklung Delta-Herrschaft ME06 Booster Display - DE",
-   "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-delta-herrschaft-me06-booster-display-deutsch",
-   "price": 199.9,
-   "shipping": 4.99,
-   "total": 204.89,
-   "stock": "out",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 903956,
-   "cmName": "Delta Reign Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3884,6 +3912,21 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Gem Pack Vol. 8 Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-8-booster-box-chinesisch",
+   "price": null,
+   "shipping": null,
+   "total": null,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": null,
+   "boosters": 8,
+   "cmId": null,
+   "cmName": null,
+   "reason": "kein passendes Set"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - White Flare Jumbo Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-white-flare-jumbo-booster-box-chinesisch",
    "price": null,
@@ -3912,17 +3955,17 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Aura Seeker M7 Booster Display (Ohne Folie) - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-ohne-folie-japanisch",
+   "title": "Pokémon - Mega-Entwicklung Flinke Fäuste Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-flinke-fauste-booster-display-deutsch",
    "price": null,
    "shipping": null,
    "total": null,
    "stock": "out",
-   "lang": "jp",
+   "lang": "de",
    "langSource": "titel",
    "boosters": null,
-   "cmId": 918805,
-   "cmName": "Aura Seeker Booster Box"
+   "cmId": 924659,
+   "cmName": "Flowing Fists Booster Box"
   },
   {
    "shop": "cardcosmos",
