@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "fetchedAt": "2026-12-19T10:15:16.208Z",
+ "date": "2026-12-20",
+ "fetchedAt": "2026-12-20T10:19:40.167Z",
  "shops": [
   {
    "id": "card-corner",
@@ -106,20 +106,6 @@
    "boosters": 36,
    "cmId": 805580,
    "cmName": "Journey Together Enhanced Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
-   "title": "Mega-Entwicklung Flinke Fäuste Display (36 Booster) (deutsch) VORVERKAUF",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Entwicklung-Flinke-Faeuste-Display-36-Booster-deutsch",
-   "price": 199.9,
-   "shipping": 6.49,
-   "total": 206.39,
-   "stock": "preorder",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": 36,
-   "cmId": 924659,
-   "cmName": "Flowing Fists Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -501,20 +487,6 @@
   },
   {
    "shop": "gate-to-the-games",
-   "title": "Schwert & Schild Astralglanz Display (36 Booster) (deutsch)",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Schwert-Schild-Astralglanz-Display-36-Booster-deutsch",
-   "price": 493.9,
-   "shipping": 6.49,
-   "total": 500.39,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": 36,
-   "cmId": 611352,
-   "cmName": "Astral Radiance Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
    "title": "Schwert & Schild Fusions Angriff Display (36 Booster)",
    "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Schwert-Schild-Fusions-Angriff-Display-36-Booster",
    "price": 899.99,
@@ -685,6 +657,20 @@
   },
   {
    "shop": "gate-to-the-games",
+   "title": "Mega-Entwicklung Flinke Fäuste Display (36 Booster) (deutsch) VORVERKAUF",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Entwicklung-Flinke-Faeuste-Display-36-Booster-deutsch",
+   "price": 199.9,
+   "shipping": 6.49,
+   "total": 206.39,
+   "stock": "preorder",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 924659,
+   "cmName": "Flowing Fists Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
    "title": "Mega Entwicklung 18er Display (18 Booster) (deutsch)",
    "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Mega-Entwicklung-18er-Display-18-Booster-deutsch",
    "price": 139.9,
@@ -850,6 +836,20 @@
    "boosters": 36,
    "cmId": 665526,
    "cmName": "Lost Origin Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Schwert & Schild Astralglanz Display (36 Booster) (deutsch)",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Schwert-Schild-Astralglanz-Display-36-Booster-deutsch",
+   "price": 493.9,
+   "shipping": 6.49,
+   "total": 500.39,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 611352,
+   "cmName": "Astral Radiance Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -2622,20 +2622,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Mega-Entwicklung Delta-Herrschaft ME06 Booster Display - DE",
-   "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-delta-herrschaft-me06-booster-display-deutsch",
-   "price": 199.9,
-   "shipping": 4.99,
-   "total": 204.89,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 903956,
-   "cmName": "Delta Reign Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Verlorener Ursprung Booster Display - DE",
    "url": "https://cardcosmos.de/products/pokemon-verlorener-ursprung-booster-display-deutsch",
    "price": 429.9,
@@ -3433,6 +3419,20 @@
    "boosters": null,
    "cmId": 703156,
    "cmName": "Paldea Evolved Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Mega-Entwicklung Delta-Herrschaft ME06 Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-delta-herrschaft-me06-booster-display-deutsch",
+   "price": 199.9,
+   "shipping": 4.99,
+   "total": 204.89,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 903956,
+   "cmName": "Delta Reign Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -4366,7 +4366,7 @@
    "price": 174.99,
    "shipping": 5.99,
    "total": 180.98,
-   "stock": "in",
+   "stock": "out",
    "lang": "de",
    "langSource": "titel",
    "boosters": null,
