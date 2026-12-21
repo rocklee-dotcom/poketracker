@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "fetchedAt": "2026-12-20T10:19:40.167Z",
+ "date": "2026-12-21",
+ "fetchedAt": "2026-12-21T12:11:22.043Z",
  "shops": [
   {
    "id": "card-corner",
@@ -22,7 +22,7 @@
    "raw": 176,
    "displays": 121,
    "matched": 121,
-   "seconds": 16
+   "seconds": 17
   },
   {
    "id": "trader-online",
@@ -39,9 +39,9 @@
    "name": "Cardcosmos",
    "ok": true,
    "errors": [],
-   "raw": 199,
-   "displays": 144,
-   "matched": 140,
+   "raw": 200,
+   "displays": 142,
+   "matched": 138,
    "seconds": 1
   },
   {
@@ -554,20 +554,6 @@
    "boosters": null,
    "cmId": 294124,
    "cmName": "Sun & Moon Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
-   "title": "Pokemon XY Set 12: Evolution Display (deutsch) *Absolute Rarität*",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Karten/Pokemon-Displays/Evolution-Booster-Display-deutschhtml",
-   "price": 4999.99,
-   "shipping": 6.49,
-   "total": 5006.48,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 293332,
-   "cmName": "Evolutions Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -1102,6 +1088,20 @@
    "boosters": null,
    "cmId": 290088,
    "cmName": "Steam Siege Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Pokemon XY Set 12: Evolution Display (deutsch) *Absolute Rarität*",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Karten/Pokemon-Displays/Evolution-Booster-Display-deutschhtml",
+   "price": 4999.99,
+   "shipping": 6.49,
+   "total": 5006.48,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 293332,
+   "cmName": "Evolutions Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -2188,20 +2188,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Mega Brave 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
-   "price": 64.9,
-   "shipping": 4.99,
-   "total": 69.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 831326,
-   "cmName": "Mega Brave Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 6 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-6-booster-box-chinesisch",
    "price": 24.9,
@@ -2664,20 +2650,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Abyss Eye 30er Display (Ohne Folie) - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-abyss-eye-30er-display-noshrink-japanisch",
-   "price": 72.9,
-   "shipping": 4.99,
-   "total": 77.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 883955,
-   "cmName": "Abyss Eye Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Super Electric Breaker Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-super-electric-breaker-display-japanisch",
    "price": 199.9,
@@ -2689,20 +2661,6 @@
    "boosters": null,
    "cmId": 789976,
    "cmName": "Super Electric Breaker Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Aura Seeker M7 Booster Display (Ohne Folie) - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-ohne-folie-japanisch",
-   "price": null,
-   "shipping": null,
-   "total": null,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918805,
-   "cmName": "Aura Seeker Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2759,6 +2717,20 @@
    "boosters": null,
    "cmId": 823793,
    "cmName": "White Flare JP Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Mega Brave 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
+   "price": 64.9,
+   "shipping": 4.99,
+   "total": 69.89,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 831326,
+   "cmName": "Mega Brave Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3380,6 +3352,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Mega-Entwicklung Delta-Herrschaft ME06 Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-delta-herrschaft-me06-booster-display-deutsch",
+   "price": 199.9,
+   "shipping": 4.99,
+   "total": 204.89,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 903956,
+   "cmName": "Delta Reign Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Fatale Flammen 18er Booster Box - DE",
    "url": "https://cardcosmos.de/products/pokemon-fatale-flammen-18er-booster-box-deutsch",
    "price": 179.9,
@@ -3419,20 +3405,6 @@
    "boosters": null,
    "cmId": 703156,
    "cmName": "Paldea Evolved Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Mega-Entwicklung Delta-Herrschaft ME06 Booster Display - DE",
-   "url": "https://cardcosmos.de/products/pokemon-mega-entwicklung-delta-herrschaft-me06-booster-display-deutsch",
-   "price": 199.9,
-   "shipping": 4.99,
-   "total": 204.89,
-   "stock": "out",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 903956,
-   "cmName": "Delta Reign Booster Box"
   },
   {
    "shop": "cardcosmos",
