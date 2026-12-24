@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "fetchedAt": "2026-12-23T11:44:29.323Z",
+ "date": "2026-12-24",
+ "fetchedAt": "2026-12-24T11:50:04.258Z",
  "shops": [
   {
    "id": "card-corner",
@@ -2384,20 +2384,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Gem Pack Vol. 3 Booster Box - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-3-booster-box-chinesich-sammler-edition",
-   "price": 69.9,
-   "shipping": 4.99,
-   "total": 74.89,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": 3,
-   "cmId": 845908,
-   "cmName": "CBB3C: Gem Pack Vol. 3 Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Blade Awakening Slim Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-blade-awakening-slim-booster-box-chinesisch",
    "price": 22.9,
@@ -2496,20 +2482,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - White Flare CSV10.6C Slim Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-white-flare-csv10-6c-slim-booster-display-chinesisch",
-   "price": 39.9,
-   "shipping": 4.99,
-   "total": 44.89,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918521,
-   "cmName": "CSV10.6C: White Flare S-Ch Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Black Bolt CSV10.5C Slim Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-black-bolt-csv10-5c-slim-booster-display-chinesisch",
    "price": 39.9,
@@ -2521,6 +2493,20 @@
    "boosters": null,
    "cmId": 918518,
    "cmName": "CSV10.5C: Black Bolt S-Ch Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - White Flare CSV10.6C Slim Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-white-flare-csv10-6c-slim-booster-display-chinesisch",
+   "price": 39.9,
+   "shipping": 4.99,
+   "total": 44.89,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918521,
+   "cmName": "CSV10.6C: White Flare S-Ch Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2692,6 +2678,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Black Bolt Jumbo Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-black-bolt-jumbo-booster-display-chinesisch",
+   "price": 49.9,
+   "shipping": 4.99,
+   "total": 54.89,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918519,
+   "cmName": "CSV10.5C: Black Bolt S-Ch Jumbo Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Verlorener Ursprung Booster Display - DE",
    "url": "https://cardcosmos.de/products/pokemon-verlorener-ursprung-booster-display-deutsch",
    "price": 429.9,
@@ -2745,20 +2745,6 @@
    "boosters": null,
    "cmId": 918520,
    "cmName": "CSV10.6C: White Flare S-Ch Jumbo Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Black Bolt Jumbo Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-black-bolt-jumbo-booster-display-chinesisch",
-   "price": 49.9,
-   "shipping": 4.99,
-   "total": 54.89,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918519,
-   "cmName": "CSV10.5C: Black Bolt S-Ch Jumbo Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2843,6 +2829,20 @@
    "boosters": 10,
    "cmId": 740461,
    "cmName": "Shiny Treasure ex Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Gem Pack Vol. 3 Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-3-booster-box-chinesich-sammler-edition",
+   "price": 69.9,
+   "shipping": 4.99,
+   "total": 74.89,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": 3,
+   "cmId": 845908,
+   "cmName": "CBB3C: Gem Pack Vol. 3 Booster Box"
   },
   {
    "shop": "cardcosmos",
