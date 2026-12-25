@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "fetchedAt": "2026-12-24T11:50:04.258Z",
+ "date": "2026-12-25",
+ "fetchedAt": "2026-12-25T11:43:53.759Z",
  "shops": [
   {
    "id": "card-corner",
@@ -2468,20 +2468,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Super Electric Breaker 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-super-electric-breaker-30er-display-jpn",
-   "price": 249.9,
-   "shipping": 4.99,
-   "total": 254.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 789976,
-   "cmName": "Super Electric Breaker Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Black Bolt CSV10.5C Slim Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-black-bolt-csv10-5c-slim-booster-display-chinesisch",
    "price": 39.9,
@@ -2493,6 +2479,20 @@
    "boosters": null,
    "cmId": 918518,
    "cmName": "CSV10.5C: Black Bolt S-Ch Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Super Electric Breaker 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-super-electric-breaker-30er-display-jpn",
+   "price": 249.9,
+   "shipping": 4.99,
+   "total": 254.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 789976,
+   "cmName": "Super Electric Breaker Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2650,17 +2650,17 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Clay Burst 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-clay-burst-30er-display-japanisch",
-   "price": 119.99,
+   "title": "Pokémon - Black Bolt Jumbo Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-black-bolt-jumbo-booster-display-chinesisch",
+   "price": 49.9,
    "shipping": 4.99,
-   "total": 124.98,
+   "total": 54.89,
    "stock": "in",
-   "lang": "jp",
+   "lang": "cn",
    "langSource": "titel",
-   "boosters": 30,
-   "cmId": 702933,
-   "cmName": "Clay Burst Booster Box"
+   "boosters": null,
+   "cmId": 918519,
+   "cmName": "CSV10.5C: Black Bolt S-Ch Jumbo Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2678,31 +2678,17 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Black Bolt Jumbo Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-black-bolt-jumbo-booster-display-chinesisch",
-   "price": 49.9,
+   "title": "Pokémon - Clay Burst 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-clay-burst-30er-display-japanisch",
+   "price": 119.99,
    "shipping": 4.99,
-   "total": 54.89,
+   "total": 124.98,
    "stock": "in",
-   "lang": "cn",
+   "lang": "jp",
    "langSource": "titel",
-   "boosters": null,
-   "cmId": 918519,
-   "cmName": "CSV10.5C: Black Bolt S-Ch Jumbo Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Verlorener Ursprung Booster Display - DE",
-   "url": "https://cardcosmos.de/products/pokemon-verlorener-ursprung-booster-display-deutsch",
-   "price": 429.9,
-   "shipping": 4.99,
-   "total": 434.89,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 665526,
-   "cmName": "Lost Origin Booster Box"
+   "boosters": 30,
+   "cmId": 702933,
+   "cmName": "Clay Burst Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2717,6 +2703,20 @@
    "boosters": null,
    "cmId": 885545,
    "cmName": "Pitch Black Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Verlorener Ursprung Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-verlorener-ursprung-booster-display-deutsch",
+   "price": 429.9,
+   "shipping": 4.99,
+   "total": 434.89,
+   "stock": "in",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 665526,
+   "cmName": "Lost Origin Booster Box"
   },
   {
    "shop": "cardcosmos",
