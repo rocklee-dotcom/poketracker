@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "fetchedAt": "2026-12-26T11:13:24.597Z",
+ "date": "2026-12-27",
+ "fetchedAt": "2026-12-27T11:23:33.327Z",
  "shops": [
   {
    "id": "card-corner",
@@ -22,7 +22,7 @@
    "raw": 176,
    "displays": 121,
    "matched": 121,
-   "seconds": 17
+   "seconds": 16
   },
   {
    "id": "trader-online",
@@ -70,12 +70,16 @@
   {
    "id": "loco-tcg",
    "name": "Loco TCG",
-   "ok": true,
-   "errors": [],
-   "raw": 12,
-   "displays": 7,
-   "matched": 7,
-   "seconds": 6
+   "ok": false,
+   "errors": [
+    "https://loco-tcg.de/wp-json/wc/store/v1/products?search=display&per_page=20&page=1: fetch failed",
+    "https://loco-tcg.de/wp-json/wc/store/v1/products?search=booster%20box&per_page=20&page=1: fetch failed"
+   ],
+   "raw": 0,
+   "displays": 0,
+   "matched": 0,
+   "warning": "nur 0 Displays (vorher 7)",
+   "seconds": 94
   }
  ],
  "offers": [
@@ -123,20 +127,6 @@
   },
   {
    "shop": "gate-to-the-games",
-   "title": "Mega-Entwicklung Delta Herrschaft Display (36 Booster) (deutsch)",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Entwicklung-Delta-Herrschaft-Display-36-Booster-deutsch",
-   "price": 179.9,
-   "shipping": 6.49,
-   "total": 186.39,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": 36,
-   "cmId": 903956,
-   "cmName": "Delta Reign Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
    "title": "Mega Evolution Pitch Black Display (36 Booster) (englisch)",
    "url": "https://www.gate-to-the-games.de/Mega-Evolution-Pitch-Black-Display-36-Booster-englisch",
    "price": 249.9,
@@ -144,20 +134,6 @@
    "total": 256.39,
    "stock": "in",
    "lang": "en",
-   "langSource": "titel",
-   "boosters": 36,
-   "cmId": 885545,
-   "cmName": "Pitch Black Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
-   "title": "Mega-Entwicklung Dunkelnacht Display (36 Booster) (deutsch)",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Entwicklung-Dunkelnacht-Display-36-Booster-deutsch",
-   "price": 189.9,
-   "shipping": 6.49,
-   "total": 196.39,
-   "stock": "in",
-   "lang": "de",
    "langSource": "titel",
    "boosters": 36,
    "cmId": 885545,
@@ -190,20 +166,6 @@
    "boosters": 18,
    "cmId": 401694,
    "cmName": "Lost Thunder Booster Box (18 Boosters)"
-  },
-  {
-   "shop": "gate-to-the-games",
-   "title": "Mega-Entwicklung Wachsendes Chaos Display (36 Booster) (deutsch)",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Mega-Entwicklung-Wachsendes-Chaos-Display-36-Booster-deutsch",
-   "price": 189.9,
-   "shipping": 6.49,
-   "total": 196.39,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": 36,
-   "cmId": 877295,
-   "cmName": "Chaos Rising Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -654,6 +616,48 @@
    "boosters": 36,
    "cmId": 924659,
    "cmName": "Flowing Fists Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Mega-Entwicklung Delta Herrschaft Display (36 Booster) (deutsch)",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Entwicklung-Delta-Herrschaft-Display-36-Booster-deutsch",
+   "price": 179.9,
+   "shipping": 6.49,
+   "total": 186.39,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 903956,
+   "cmName": "Delta Reign Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Mega-Entwicklung Dunkelnacht Display (36 Booster) (deutsch)",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Entwicklung-Dunkelnacht-Display-36-Booster-deutsch",
+   "price": 189.9,
+   "shipping": 6.49,
+   "total": 196.39,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 885545,
+   "cmName": "Pitch Black Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Mega-Entwicklung Wachsendes Chaos Display (36 Booster) (deutsch)",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Mega-Entwicklung-Wachsendes-Chaos-Display-36-Booster-deutsch",
+   "price": 189.9,
+   "shipping": 6.49,
+   "total": 196.39,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 877295,
+   "cmName": "Chaos Rising Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -2230,20 +2234,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Nihil Zero 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-nihil-zero-display-japanisch",
-   "price": 59.9,
-   "shipping": 4.99,
-   "total": 64.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 864283,
-   "cmName": "Nihil Zero Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 7 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-7-booster-box-chinesich",
    "price": 36.9,
@@ -2255,6 +2245,20 @@
    "boosters": 7,
    "cmId": 918517,
    "cmName": "CBB7C: Gem Pack Vol. 7 Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Nihil Zero 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-nihil-zero-display-japanisch",
+   "price": 59.9,
+   "shipping": 4.99,
+   "total": 64.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 864283,
+   "cmName": "Nihil Zero Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2468,20 +2472,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Night Wanderer 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-night-wanderer-30er-display-japanisch",
-   "price": 94.99,
-   "shipping": 4.99,
-   "total": 99.98,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 769158,
-   "cmName": "Night Wanderer Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - White Flare CSV10.6C Slim Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-white-flare-csv10-6c-slim-booster-display-chinesisch",
    "price": 39.9,
@@ -2493,6 +2483,20 @@
    "boosters": null,
    "cmId": 918521,
    "cmName": "CSV10.6C: White Flare S-Ch Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Night Wanderer 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-night-wanderer-30er-display-japanisch",
+   "price": 94.99,
+   "shipping": 4.99,
+   "total": 99.98,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 769158,
+   "cmName": "Night Wanderer Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2647,20 +2651,6 @@
    "boosters": 30,
    "cmId": 695793,
    "cmName": "Triplet Beat Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - White Flare Jumbo Booster Box - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-white-flare-jumbo-booster-box-chinesisch",
-   "price": 49.9,
-   "shipping": 4.99,
-   "total": 54.89,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918520,
-   "cmName": "CSV10.6C: White Flare S-Ch Jumbo Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3183,6 +3173,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Black Bolt Jumbo Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-black-bolt-jumbo-booster-display-chinesisch",
+   "price": 49.9,
+   "shipping": 4.99,
+   "total": 54.89,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918519,
+   "cmName": "CSV10.5C: Black Bolt S-Ch Jumbo Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Mega Inferno X Display OHNE FOLIE - JPN",
    "url": "https://cardcosmos.de/products/pokemon-mega-inferno-x-display-ohne-folie-japanisch",
    "price": 99.99,
@@ -3225,20 +3229,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Black Bolt Jumbo Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-black-bolt-jumbo-booster-display-chinesisch",
-   "price": 49.9,
-   "shipping": 4.99,
-   "total": 54.89,
-   "stock": "out",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918519,
-   "cmName": "CSV10.5C: Black Bolt S-Ch Jumbo Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Storm Emerald M6F Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-storm-emeralda-m6f-booster-display-chinesisch",
    "price": 89.9,
@@ -3251,6 +3241,20 @@
    "cmId": null,
    "cmName": null,
    "reason": "kein passendes Set"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - White Flare Jumbo Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-white-flare-jumbo-booster-box-chinesisch",
+   "price": 49.9,
+   "shipping": 4.99,
+   "total": 54.89,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918520,
+   "cmName": "CSV10.6C: White Flare S-Ch Jumbo Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -4315,104 +4319,6 @@
    "boosters": 18,
    "cmId": 776326,
    "cmName": "Stellar Crown Booster Box (18 Boosters)"
-  },
-  {
-   "shop": "loco-tcg",
-   "title": "Pokémon Storm Emeralda (M6) Display Sealed – Japanisch",
-   "url": "https://loco-tcg.de/produkt/pokemon-storm-emeralda-m6-display-sealed-japanisch/",
-   "price": 82.99,
-   "shipping": 5.99,
-   "total": 88.98,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 895668,
-   "cmName": "Storm Emeralda Booster Box"
-  },
-  {
-   "shop": "loco-tcg",
-   "title": "Pokémon Mega-Entwicklung Delta Herrschaft Display – Deutsch",
-   "url": "https://loco-tcg.de/produkt/pokemon-mega-entwicklung-delta-herrschaft-display-deutsch/",
-   "price": 174.99,
-   "shipping": 5.99,
-   "total": 180.98,
-   "stock": "out",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 903956,
-   "cmName": "Delta Reign Booster Box"
-  },
-  {
-   "shop": "loco-tcg",
-   "title": "Pokémon 30th Celebration Booster Display – Chinesisch",
-   "url": "https://loco-tcg.de/produkt/pokemon-30th-celebration-booster-display-chinesisch/",
-   "price": 109.99,
-   "shipping": 5.99,
-   "total": 115.98,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 908934,
-   "cmName": "30th Celebration Simplified Chinese Booster Box"
-  },
-  {
-   "shop": "loco-tcg",
-   "title": "Pokémon Mega Evolution Pitch Black Display – Englisch",
-   "url": "https://loco-tcg.de/produkt/pokemon-mega-evolution-pitch-black-display-englisch/",
-   "price": 199.99,
-   "shipping": 5.99,
-   "total": 205.98,
-   "stock": "in",
-   "lang": "en",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 885545,
-   "cmName": "Pitch Black Booster Box"
-  },
-  {
-   "shop": "loco-tcg",
-   "title": "Pokémon Mega Entwicklung Display – DE",
-   "url": "https://loco-tcg.de/produkt/pokemon-mega-entwicklung-display-de/",
-   "price": 199.99,
-   "shipping": 5.99,
-   "total": 205.98,
-   "stock": "in",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 834832,
-   "cmName": "Mega Evolution Booster Box"
-  },
-  {
-   "shop": "loco-tcg",
-   "title": "Pokémon Scarlet & Violet Journey Together Display – EN",
-   "url": "https://loco-tcg.de/produkt/pokemon-scarlet-violet-journey-together-display-en/",
-   "price": 229.99,
-   "shipping": 5.99,
-   "total": 235.98,
-   "stock": "in",
-   "lang": "en",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 805579,
-   "cmName": "Journey Together Booster Box"
-  },
-  {
-   "shop": "loco-tcg",
-   "title": "Pokémon Gem Pack Vol. 5 Booster Box – CBB5 Chinesisch",
-   "url": "https://loco-tcg.de/produkt/pokemon-gem-pack-vol-5-booster-box-cbb5-chinesisch/",
-   "price": 45.99,
-   "shipping": 5.99,
-   "total": 51.98,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": 5,
-   "cmId": 880331,
-   "cmName": "CBB5C: Gem Pack Vol. 5 Booster Box"
   }
  ]
 }
