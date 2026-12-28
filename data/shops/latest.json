@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "fetchedAt": "2026-12-27T11:23:33.327Z",
+ "date": "2026-12-28",
+ "fetchedAt": "2026-12-28T13:35:23.533Z",
  "shops": [
   {
    "id": "card-corner",
@@ -42,7 +42,7 @@
    "raw": 200,
    "displays": 142,
    "matched": 139,
-   "seconds": 2
+   "seconds": 1
   },
   {
    "id": "balucards",
@@ -70,16 +70,12 @@
   {
    "id": "loco-tcg",
    "name": "Loco TCG",
-   "ok": false,
-   "errors": [
-    "https://loco-tcg.de/wp-json/wc/store/v1/products?search=display&per_page=20&page=1: fetch failed",
-    "https://loco-tcg.de/wp-json/wc/store/v1/products?search=booster%20box&per_page=20&page=1: fetch failed"
-   ],
-   "raw": 0,
-   "displays": 0,
-   "matched": 0,
-   "warning": "nur 0 Displays (vorher 7)",
-   "seconds": 94
+   "ok": true,
+   "errors": [],
+   "raw": 12,
+   "displays": 7,
+   "matched": 7,
+   "seconds": 6
   }
  ],
  "offers": [
@@ -2136,20 +2132,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Abyss Eye 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-abyss-eye-30er-display-japanisch",
-   "price": 69.9,
-   "shipping": 4.99,
-   "total": 74.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 883955,
-   "cmName": "Abyss Eye Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 4 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-4-booster-box-chinesisch-sammler-edition",
    "price": 29.85,
@@ -2161,6 +2143,20 @@
    "boosters": 4,
    "cmId": 866295,
    "cmName": "CBB4C: Gem Pack Vol. 4 Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Abyss Eye 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-abyss-eye-30er-display-japanisch",
+   "price": 69.9,
+   "shipping": 4.99,
+   "total": 74.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 883955,
+   "cmName": "Abyss Eye Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2278,9 +2274,9 @@
    "shop": "cardcosmos",
    "title": "Pokémon - Terastal Gathering Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-terastal-gathering-booster-box-chinesisch",
-   "price": 59.9,
+   "price": 64.9,
    "shipping": 4.99,
-   "total": 64.89,
+   "total": 69.89,
    "stock": "in",
    "lang": "cn",
    "langSource": "titel",
@@ -2329,20 +2325,6 @@
    "boosters": null,
    "cmId": 895487,
    "cmName": "CSV10C: Chasing Glory Together Jumbo Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Aura Seeker M7 Booster Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-japanisch",
-   "price": 69.9,
-   "shipping": 4.99,
-   "total": 74.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918805,
-   "cmName": "Aura Seeker Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2612,20 +2594,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Raging Surf 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-raging-surf-30er-display-japanisch",
-   "price": 119.99,
-   "shipping": 4.99,
-   "total": 124.98,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 726556,
-   "cmName": "Raging Surf Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Scarlet ex 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-scarlet-ex-30er-display-japanisch",
    "price": 94.99,
@@ -2791,6 +2759,20 @@
    "boosters": 10,
    "cmId": 794934,
    "cmName": "Terastal Festival ex Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Aura Seeker M7 Booster Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-japanisch",
+   "price": 69.9,
+   "shipping": 4.99,
+   "total": 74.89,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918805,
+   "cmName": "Aura Seeker Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3047,6 +3029,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Raging Surf 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-raging-surf-30er-display-japanisch",
+   "price": 119.99,
+   "shipping": 4.99,
+   "total": 124.98,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 726556,
+   "cmName": "Raging Surf Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Blade Awakening Jumbo Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-blade-awakening-jumbo-booster-box-chinesisch",
    "price": 44.9,
@@ -3229,6 +3225,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - White Flare Jumbo Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-white-flare-jumbo-booster-box-chinesisch",
+   "price": 49.9,
+   "shipping": 4.99,
+   "total": 54.89,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 918520,
+   "cmName": "CSV10.6C: White Flare S-Ch Jumbo Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Storm Emerald M6F Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-storm-emeralda-m6f-booster-display-chinesisch",
    "price": 89.9,
@@ -3241,20 +3251,6 @@
    "cmId": null,
    "cmName": null,
    "reason": "kein passendes Set"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - White Flare Jumbo Booster Box - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-white-flare-jumbo-booster-box-chinesisch",
-   "price": 49.9,
-   "shipping": 4.99,
-   "total": 54.89,
-   "stock": "out",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 918520,
-   "cmName": "CSV10.6C: White Flare S-Ch Jumbo Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -4319,6 +4315,104 @@
    "boosters": 18,
    "cmId": 776326,
    "cmName": "Stellar Crown Booster Box (18 Boosters)"
+  },
+  {
+   "shop": "loco-tcg",
+   "title": "Pokémon Storm Emeralda (M6) Display Sealed – Japanisch",
+   "url": "https://loco-tcg.de/produkt/pokemon-storm-emeralda-m6-display-sealed-japanisch/",
+   "price": 82.99,
+   "shipping": 5.99,
+   "total": 88.98,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 895668,
+   "cmName": "Storm Emeralda Booster Box"
+  },
+  {
+   "shop": "loco-tcg",
+   "title": "Pokémon Mega-Entwicklung Delta Herrschaft Display – Deutsch",
+   "url": "https://loco-tcg.de/produkt/pokemon-mega-entwicklung-delta-herrschaft-display-deutsch/",
+   "price": 174.99,
+   "shipping": 5.99,
+   "total": 180.98,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 903956,
+   "cmName": "Delta Reign Booster Box"
+  },
+  {
+   "shop": "loco-tcg",
+   "title": "Pokémon 30th Celebration Booster Display – Chinesisch",
+   "url": "https://loco-tcg.de/produkt/pokemon-30th-celebration-booster-display-chinesisch/",
+   "price": 109.99,
+   "shipping": 5.99,
+   "total": 115.98,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 908934,
+   "cmName": "30th Celebration Simplified Chinese Booster Box"
+  },
+  {
+   "shop": "loco-tcg",
+   "title": "Pokémon Mega Evolution Pitch Black Display – Englisch",
+   "url": "https://loco-tcg.de/produkt/pokemon-mega-evolution-pitch-black-display-englisch/",
+   "price": 199.99,
+   "shipping": 5.99,
+   "total": 205.98,
+   "stock": "in",
+   "lang": "en",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 885545,
+   "cmName": "Pitch Black Booster Box"
+  },
+  {
+   "shop": "loco-tcg",
+   "title": "Pokémon Mega Entwicklung Display – DE",
+   "url": "https://loco-tcg.de/produkt/pokemon-mega-entwicklung-display-de/",
+   "price": 199.99,
+   "shipping": 5.99,
+   "total": 205.98,
+   "stock": "in",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 834832,
+   "cmName": "Mega Evolution Booster Box"
+  },
+  {
+   "shop": "loco-tcg",
+   "title": "Pokémon Scarlet & Violet Journey Together Display – EN",
+   "url": "https://loco-tcg.de/produkt/pokemon-scarlet-violet-journey-together-display-en/",
+   "price": 229.99,
+   "shipping": 5.99,
+   "total": 235.98,
+   "stock": "in",
+   "lang": "en",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 805579,
+   "cmName": "Journey Together Booster Box"
+  },
+  {
+   "shop": "loco-tcg",
+   "title": "Pokémon Gem Pack Vol. 5 Booster Box – CBB5 Chinesisch",
+   "url": "https://loco-tcg.de/produkt/pokemon-gem-pack-vol-5-booster-box-cbb5-chinesisch/",
+   "price": 45.99,
+   "shipping": 5.99,
+   "total": 51.98,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": 5,
+   "cmId": 880331,
+   "cmName": "CBB5C: Gem Pack Vol. 5 Booster Box"
   }
  ]
 }
