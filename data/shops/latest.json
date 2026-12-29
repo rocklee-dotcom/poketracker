@@ -1,6 +1,6 @@
 {
- "date": "2026-12-28",
- "fetchedAt": "2026-12-28T13:35:23.533Z",
+ "date": "2026-12-29",
+ "fetchedAt": "2026-12-29T12:56:31.213Z",
  "shops": [
   {
    "id": "card-corner",
@@ -42,7 +42,7 @@
    "raw": 200,
    "displays": 142,
    "matched": 139,
-   "seconds": 1
+   "seconds": 2
   },
   {
    "id": "balucards",
@@ -116,6 +116,20 @@
    "total": 226.39,
    "stock": "in",
    "lang": "en",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 903956,
+   "cmName": "Delta Reign Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Mega-Entwicklung Delta Herrschaft Display (36 Booster) (deutsch)",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Entwicklung-Delta-Herrschaft-Display-36-Booster-deutsch",
+   "price": 179.9,
+   "shipping": 6.49,
+   "total": 186.39,
+   "stock": "in",
+   "lang": "de",
    "langSource": "titel",
    "boosters": 36,
    "cmId": 903956,
@@ -612,20 +626,6 @@
    "boosters": 36,
    "cmId": 924659,
    "cmName": "Flowing Fists Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
-   "title": "Mega-Entwicklung Delta Herrschaft Display (36 Booster) (deutsch)",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Mega-Entwicklung-Delta-Herrschaft-Display-36-Booster-deutsch",
-   "price": 179.9,
-   "shipping": 6.49,
-   "total": 186.39,
-   "stock": "out",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": 36,
-   "cmId": 903956,
-   "cmName": "Delta Reign Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -2134,9 +2134,9 @@
    "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 4 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-4-booster-box-chinesisch-sammler-edition",
-   "price": 29.85,
+   "price": 26.9,
    "shipping": 4.99,
-   "total": 34.84,
+   "total": 31.89,
    "stock": "in",
    "lang": "cn",
    "langSource": "titel",
