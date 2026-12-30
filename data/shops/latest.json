@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "fetchedAt": "2026-12-29T12:56:31.213Z",
+ "date": "2026-12-30",
+ "fetchedAt": "2026-12-30T12:08:26.400Z",
  "shops": [
   {
    "id": "card-corner",
@@ -22,7 +22,7 @@
    "raw": 176,
    "displays": 121,
    "matched": 121,
-   "seconds": 16
+   "seconds": 17
   },
   {
    "id": "trader-online",
@@ -2316,9 +2316,9 @@
    "shop": "cardcosmos",
    "title": "Pokémon - Chasing Glory CSV10C Jumbo Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-chasing-glory-csv10c-jumbo-booster-display-chinesisch",
-   "price": 44.9,
+   "price": 49.9,
    "shipping": 4.99,
-   "total": 49.89,
+   "total": 54.89,
    "stock": "in",
    "lang": "cn",
    "langSource": "titel",
@@ -2426,20 +2426,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Stellar Miracle 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-stellar-miracle-30er-display-japanisch",
-   "price": 94.9,
-   "shipping": 4.99,
-   "total": 99.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 773318,
-   "cmName": "Stellar Miracle Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Black Bolt CSV10.5C Slim Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-black-bolt-csv10-5c-slim-booster-display-chinesisch",
    "price": 39.9,
@@ -2451,6 +2437,20 @@
    "boosters": null,
    "cmId": 918518,
    "cmName": "CSV10.5C: Black Bolt S-Ch Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Stellar Miracle 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-stellar-miracle-30er-display-japanisch",
+   "price": 94.9,
+   "shipping": 4.99,
+   "total": 99.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 773318,
+   "cmName": "Stellar Miracle Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2484,9 +2484,9 @@
    "shop": "cardcosmos",
    "title": "Pokémon - Super Electric Breaker 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-super-electric-breaker-30er-display-jpn",
-   "price": 249.9,
+   "price": 199.9,
    "shipping": 4.99,
-   "total": 254.89,
+   "total": 204.89,
    "stock": "in",
    "lang": "jp",
    "langSource": "titel",
@@ -2512,9 +2512,9 @@
    "shop": "cardcosmos",
    "title": "Pokémon - Mega-Entwicklung Fatale Flammen Booster Box - DE",
    "url": "https://cardcosmos.de/products/pokemon-fatale-flammen-booster-box-deutsch",
-   "price": 319.9,
+   "price": 269.9,
    "shipping": 4.99,
-   "total": 324.89,
+   "total": 274.89,
    "stock": "in",
    "lang": "de",
    "langSource": "titel",
@@ -2918,29 +2918,15 @@
    "shop": "cardcosmos",
    "title": "Pokémon - Stellar Crystal CSV9C Jumbo Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-stellar-crystal-csv9c-jumbo-booster-display-chinesisch",
-   "price": 49.9,
+   "price": 59.9,
    "shipping": 4.99,
-   "total": 54.89,
+   "total": 64.89,
    "stock": "out",
    "lang": "cn",
    "langSource": "titel",
    "boosters": null,
    "cmId": 885521,
    "cmName": "CSV9C: Stellar Crystal Jumbo Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Hot Wind Arena / Heat Wave Arena 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-heat-wave-arena-30er-display-jpn",
-   "price": 129.99,
-   "shipping": 4.99,
-   "total": 134.98,
-   "stock": "out",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 810652,
-   "cmName": "Heat Wave Arena Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2955,6 +2941,20 @@
    "boosters": null,
    "cmId": 840066,
    "cmName": "CSV5C: Dark Crystal Blaze Jumbo Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Hot Wind Arena / Heat Wave Arena 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-heat-wave-arena-30er-display-jpn",
+   "price": 129.99,
+   "shipping": 4.99,
+   "total": 134.98,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 810652,
+   "cmName": "Heat Wave Arena Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3015,6 +3015,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Blade Awakening Jumbo Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-blade-awakening-jumbo-booster-box-chinesisch",
+   "price": 44.9,
+   "shipping": 4.99,
+   "total": 49.89,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 862203,
+   "cmName": "CSV7C: Blade Awakening Jumbo Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Twilight Masquerade Booster Display - EN",
    "url": "https://cardcosmos.de/products/pokemon-twilight-masquerade-booster-display-englisch",
    "price": 299.99,
@@ -3040,20 +3054,6 @@
    "boosters": 30,
    "cmId": 726556,
    "cmName": "Raging Surf Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Blade Awakening Jumbo Booster Box - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-blade-awakening-jumbo-booster-box-chinesisch",
-   "price": 44.9,
-   "shipping": 4.99,
-   "total": 49.89,
-   "stock": "out",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 862203,
-   "cmName": "CSV7C: Blade Awakening Jumbo Booster Box"
   },
   {
    "shop": "cardcosmos",
