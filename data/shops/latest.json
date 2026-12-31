@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "fetchedAt": "2026-12-30T12:08:26.400Z",
+ "date": "2026-12-31",
+ "fetchedAt": "2026-12-31T12:38:21.972Z",
  "shops": [
   {
    "id": "card-corner",
@@ -22,7 +22,7 @@
    "raw": 176,
    "displays": 121,
    "matched": 121,
-   "seconds": 17
+   "seconds": 16
   },
   {
    "id": "trader-online",
@@ -42,7 +42,7 @@
    "raw": 200,
    "displays": 142,
    "matched": 139,
-   "seconds": 2
+   "seconds": 1
   },
   {
    "id": "balucards",
@@ -1343,20 +1343,6 @@
   },
   {
    "shop": "gate-to-the-games",
-   "title": "Pokemon Japanese Booster Box / SV4A Scarlet & Violet Shiny Treasure EX",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Japanese-Booster-Box-SV4A-Scarlet-Violet-Shiny-Treasure-EX",
-   "price": 169.9,
-   "shipping": 6.49,
-   "total": 176.39,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 740461,
-   "cmName": "Shiny Treasure ex Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
    "title": "Pokemon Japanese Booster Box / M6a 30th Celebration",
    "url": "https://www.gate-to-the-games.de/Pokemon-Japanese-Booster-Box-M6a-30th-Celebration",
    "price": 219.9,
@@ -1522,6 +1508,20 @@
    "boosters": null,
    "cmId": 749456,
    "cmName": "Cyber Judge Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Pokemon Japanese Booster Box / SV4A Scarlet & Violet Shiny Treasure EX",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Japanese-Booster-Box-SV4A-Scarlet-Violet-Shiny-Treasure-EX",
+   "price": 169.9,
+   "shipping": 6.49,
+   "total": 176.39,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 740461,
+   "cmName": "Shiny Treasure ex Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -2174,20 +2174,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Mega Symphonia 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-mega-symphonia-30er-display-japanisch",
-   "price": 54.9,
-   "shipping": 4.99,
-   "total": 59.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 831328,
-   "cmName": "Mega Symphonia Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Stellar Crystal Slim Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-stellar-crystal-slim-booster-display-chinesisch",
    "price": 24.9,
@@ -2199,6 +2185,20 @@
    "boosters": null,
    "cmId": 885520,
    "cmName": "CSV9C: Stellar Crystal Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Mega Symphonia 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-mega-symphonia-30er-display-japanisch",
+   "price": 59.9,
+   "shipping": 4.99,
+   "total": 64.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 831328,
+   "cmName": "Mega Symphonia Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2216,20 +2216,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Mega Brave 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
-   "price": 64.9,
-   "shipping": 4.99,
-   "total": 69.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 831326,
-   "cmName": "Mega Brave Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 7 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-7-booster-box-chinesich",
    "price": 36.9,
@@ -2244,17 +2230,17 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Nihil Zero 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-nihil-zero-display-japanisch",
-   "price": 59.9,
+   "title": "Pokémon - Mega Brave 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-mega-brave-display-japanisch",
+   "price": 64.9,
    "shipping": 4.99,
-   "total": 64.89,
+   "total": 69.89,
    "stock": "in",
    "lang": "jp",
    "langSource": "titel",
    "boosters": 30,
-   "cmId": 864283,
-   "cmName": "Nihil Zero Booster Box"
+   "cmId": 831326,
+   "cmName": "Mega Brave Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2269,6 +2255,20 @@
    "boosters": null,
    "cmId": 895486,
    "cmName": "CSV10C: Chasing Glory Together Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Nihil Zero 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-nihil-zero-display-japanisch",
+   "price": 54.9,
+   "shipping": 4.99,
+   "total": 59.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 864283,
+   "cmName": "Nihil Zero Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2412,20 +2412,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Battle Partners 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-battle-partners-30er-display-jpn",
-   "price": 84.9,
-   "shipping": 4.99,
-   "total": 89.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 804827,
-   "cmName": "Battle Partners Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Black Bolt CSV10.5C Slim Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-black-bolt-csv10-5c-slim-booster-display-chinesisch",
    "price": 39.9,
@@ -2440,17 +2426,17 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Stellar Miracle 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-stellar-miracle-30er-display-japanisch",
-   "price": 94.9,
+   "title": "Pokémon - Battle Partners 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-battle-partners-30er-display-jpn",
+   "price": 84.9,
    "shipping": 4.99,
-   "total": 99.89,
+   "total": 89.89,
    "stock": "in",
    "lang": "jp",
    "langSource": "titel",
    "boosters": 30,
-   "cmId": 773318,
-   "cmName": "Stellar Miracle Booster Box"
+   "cmId": 804827,
+   "cmName": "Battle Partners Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2465,6 +2451,20 @@
    "boosters": null,
    "cmId": 918521,
    "cmName": "CSV10.6C: White Flare S-Ch Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Stellar Miracle 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-stellar-miracle-30er-display-japanisch",
+   "price": 94.9,
+   "shipping": 4.99,
+   "total": 99.89,
+   "stock": "in",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 773318,
+   "cmName": "Stellar Miracle Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2538,20 +2538,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Crimson Haze 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-crimson-haze-30er-display-japanisch",
-   "price": 114.99,
-   "shipping": 4.99,
-   "total": 119.98,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 757141,
-   "cmName": "Crimson Haze Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - Cyber Judge 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-cyber-judge-30er-display-japanisch",
    "price": 99.99,
@@ -2577,20 +2563,6 @@
    "boosters": 30,
    "cmId": 732595,
    "cmName": "Ancient Roar Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Mask of Change 30er Display - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-mask-of-change-30er-display-japanisch",
-   "price": 109.9,
-   "shipping": 4.99,
-   "total": 114.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": 30,
-   "cmId": 761216,
-   "cmName": "Mask of Change Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2647,20 +2619,6 @@
    "boosters": 30,
    "cmId": 702933,
    "cmName": "Clay Burst Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Mega Evolution Pitch Black Booster Display - EN",
-   "url": "https://cardcosmos.de/products/pokemon-mega-evolution-pitch-black-booster-display-englisch",
-   "price": 219.9,
-   "shipping": 4.99,
-   "total": 224.89,
-   "stock": "in",
-   "lang": "en",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 885545,
-   "cmName": "Pitch Black Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2972,6 +2930,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Crimson Haze 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-crimson-haze-30er-display-japanisch",
+   "price": 114.99,
+   "shipping": 4.99,
+   "total": 119.98,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 757141,
+   "cmName": "Crimson Haze Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - 30th Anniversary Celebration Booster Display - TCHN",
    "url": "https://cardcosmos.de/products/pokemon-30th-anniversary-celebration-booster-display-traditional-chinese-traditionelles-chinesisch",
    "price": 119.9,
@@ -2984,6 +2956,20 @@
    "cmId": null,
    "cmName": null,
    "reason": "kein passendes Set"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Mask of Change 30er Display - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-mask-of-change-30er-display-japanisch",
+   "price": 109.9,
+   "shipping": 4.99,
+   "total": 114.89,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": 30,
+   "cmId": 761216,
+   "cmName": "Mask of Change Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3085,6 +3071,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Karmesin & Purpur: Ewige Rivalen 18er Booster Display - DE",
+   "url": "https://cardcosmos.de/products/pokemon-karmesin-purpur-ewige-rivalen-18er-booster-display-de",
+   "price": 139.9,
+   "shipping": 4.99,
+   "total": 144.89,
+   "stock": "out",
+   "lang": "de",
+   "langSource": "titel",
+   "boosters": 18,
+   "cmId": 818575,
+   "cmName": "Destined Rivals Booster Box (18 Boosters)"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Mega Evolution Pitch Black Booster Box - EN",
    "url": "https://cardcosmos.de/products/pokemon-mega-evolution-pitch-black-booster-box-englisch",
    "price": 209.9,
@@ -3124,20 +3124,6 @@
    "boosters": null,
    "cmId": 750403,
    "cmName": "Temporal Forces Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Karmesin & Purpur: Ewige Rivalen 18er Booster Display - DE",
-   "url": "https://cardcosmos.de/products/pokemon-karmesin-purpur-ewige-rivalen-18er-booster-display-de",
-   "price": 139.9,
-   "shipping": 4.99,
-   "total": 144.89,
-   "stock": "out",
-   "lang": "de",
-   "langSource": "titel",
-   "boosters": 18,
-   "cmId": 818575,
-   "cmName": "Destined Rivals Booster Box (18 Boosters)"
   },
   {
    "shop": "cardcosmos",
@@ -3461,6 +3447,20 @@
    "boosters": null,
    "cmId": 675864,
    "cmName": "Paradigm Trigger Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Mega Evolution Pitch Black Booster Display - EN",
+   "url": "https://cardcosmos.de/products/pokemon-mega-evolution-pitch-black-booster-display-englisch",
+   "price": 219.9,
+   "shipping": 4.99,
+   "total": 224.89,
+   "stock": "out",
+   "lang": "en",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 885545,
+   "cmName": "Pitch Black Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3914,9 +3914,9 @@
    "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 8 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-8-booster-box-chinesisch",
-   "price": null,
-   "shipping": null,
-   "total": null,
+   "price": 39.9,
+   "shipping": 4.99,
+   "total": 44.89,
    "stock": "out",
    "lang": "cn",
    "langSource": "titel",
