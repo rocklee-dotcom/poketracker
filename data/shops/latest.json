@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "fetchedAt": "2026-12-31T12:38:21.972Z",
+ "date": "2027-01-01",
+ "fetchedAt": "2027-01-01T13:04:26.189Z",
  "shops": [
   {
    "id": "card-corner",
@@ -42,7 +42,7 @@
    "raw": 200,
    "displays": 142,
    "matched": 139,
-   "seconds": 1
+   "seconds": 2
   },
   {
    "id": "balucards",
@@ -148,20 +148,6 @@
    "boosters": 36,
    "cmId": 885545,
    "cmName": "Pitch Black Booster Box"
-  },
-  {
-   "shop": "gate-to-the-games",
-   "title": "Mega-Evolution Chaos Rising Display (36 Booster) (englisch)",
-   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Mega-Evolution-Chaos-Rising-Display-36-Booster-englisch",
-   "price": 249.9,
-   "shipping": 6.49,
-   "total": 256.39,
-   "stock": "in",
-   "lang": "en",
-   "langSource": "titel",
-   "boosters": 36,
-   "cmId": 877295,
-   "cmName": "Chaos Rising Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -640,6 +626,20 @@
    "boosters": 36,
    "cmId": 885545,
    "cmName": "Pitch Black Booster Box"
+  },
+  {
+   "shop": "gate-to-the-games",
+   "title": "Mega-Evolution Chaos Rising Display (36 Booster) (englisch)",
+   "url": "https://www.gate-to-the-games.de/Pokemon-Karten-Mega-Evolution-Chaos-Rising-Display-36-Booster-englisch",
+   "price": 249.9,
+   "shipping": 6.49,
+   "total": 256.39,
+   "stock": "out",
+   "lang": "en",
+   "langSource": "titel",
+   "boosters": 36,
+   "cmId": 877295,
+   "cmName": "Chaos Rising Booster Box"
   },
   {
    "shop": "gate-to-the-games",
@@ -2103,20 +2103,6 @@
   },
   {
    "shop": "cardcosmos",
-   "title": "Pokémon - Mega Dream EX Booster Display M2a - JPN",
-   "url": "https://cardcosmos.de/products/pokemon-mega-dream-ex-display-japanisch",
-   "price": 109.9,
-   "shipping": 4.99,
-   "total": 114.89,
-   "stock": "in",
-   "lang": "jp",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 858380,
-   "cmName": "MEGA Dream ex Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
    "title": "Pokémon - 30th Anniversary Celebration Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-30th-anniversary-celebration-booster-display-chn",
    "price": 79.9,
@@ -2171,20 +2157,6 @@
    "boosters": 30,
    "cmId": 895668,
    "cmName": "Storm Emeralda Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Stellar Crystal Slim Booster Display - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-stellar-crystal-slim-booster-display-chinesisch",
-   "price": 24.9,
-   "shipping": 4.99,
-   "total": 29.89,
-   "stock": "in",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": null,
-   "cmId": 885520,
-   "cmName": "CSV9C: Stellar Crystal Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -2330,9 +2302,9 @@
    "shop": "cardcosmos",
    "title": "Pokémon - True Mystery CSV6C Booster Display - CHN",
    "url": "https://cardcosmos.de/products/pokemon-true-mystery-csv6c-booster-display-chinesisch",
-   "price": 24.99,
+   "price": 24.9,
    "shipping": 4.99,
-   "total": 29.98,
+   "total": 29.89,
    "stock": "in",
    "lang": "cn",
    "langSource": "titel",
@@ -2386,9 +2358,9 @@
    "shop": "cardcosmos",
    "title": "Pokémon - Gem Pack Vol. 2 Booster Box - CHN",
    "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-2-booster-box-chinesisch-sammler-edition",
-   "price": 69.9,
+   "price": 79.9,
    "shipping": 4.99,
-   "total": 74.89,
+   "total": 84.89,
    "stock": "in",
    "lang": "cn",
    "langSource": "titel",
@@ -2580,6 +2552,20 @@
   },
   {
    "shop": "cardcosmos",
+   "title": "Pokémon - Gem Pack Vol. 8 Booster Box - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-8-booster-box-chinesisch",
+   "price": 39.9,
+   "shipping": 4.99,
+   "total": 44.89,
+   "stock": "in",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": 8,
+   "cmId": 929429,
+   "cmName": "CBB8C: Gem Pack Vol. 8 Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
    "title": "Pokémon - Triple Beat 30er Display - JPN",
    "url": "https://cardcosmos.de/products/pokemon-triple-beat-30er-display-japanisch",
    "price": 149.9,
@@ -2661,6 +2647,34 @@
    "boosters": null,
    "cmId": 789976,
    "cmName": "Super Electric Breaker Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Mega Dream EX Booster Display M2a - JPN",
+   "url": "https://cardcosmos.de/products/pokemon-mega-dream-ex-display-japanisch",
+   "price": 109.9,
+   "shipping": 4.99,
+   "total": 114.89,
+   "stock": "out",
+   "lang": "jp",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 858380,
+   "cmName": "MEGA Dream ex Booster Box"
+  },
+  {
+   "shop": "cardcosmos",
+   "title": "Pokémon - Stellar Crystal Slim Booster Display - CHN",
+   "url": "https://cardcosmos.de/products/pokemon-stellar-crystal-slim-booster-display-chinesisch",
+   "price": 29.9,
+   "shipping": 4.99,
+   "total": 34.89,
+   "stock": "out",
+   "lang": "cn",
+   "langSource": "titel",
+   "boosters": null,
+   "cmId": 885520,
+   "cmName": "CSV9C: Stellar Crystal Booster Box"
   },
   {
    "shop": "cardcosmos",
@@ -3909,20 +3923,6 @@
    "boosters": null,
    "cmId": 494509,
    "cmName": "Vivid Voltage Booster Box"
-  },
-  {
-   "shop": "cardcosmos",
-   "title": "Pokémon - Gem Pack Vol. 8 Booster Box - CHN",
-   "url": "https://cardcosmos.de/products/pokemon-gem-pack-vol-8-booster-box-chinesisch",
-   "price": 39.9,
-   "shipping": 4.99,
-   "total": 44.89,
-   "stock": "out",
-   "lang": "cn",
-   "langSource": "titel",
-   "boosters": 8,
-   "cmId": 929429,
-   "cmName": "CBB8C: Gem Pack Vol. 8 Booster Box"
   },
   {
    "shop": "cardcosmos",
