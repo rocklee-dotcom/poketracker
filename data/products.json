@@ -1,7 +1,7 @@
 {
-  "priceDate": "2027-01-01",
-  "cardmarketCreatedAt": "2027-01-01T02:42:41+0100",
-  "updatedAt": "2027-01-01T13:03:54.009Z",
+  "priceDate": "2027-01-02",
+  "cardmarketCreatedAt": "2027-01-02T02:45:31+0100",
+  "updatedAt": "2027-01-02T11:41:09.638Z",
   "count": 1502,
   "products": [
     {
@@ -46,8 +46,8 @@
       "regionReason": "name-marker",
       "added": "2026-12-21",
       "trend": null,
-      "avg": null,
-      "low": 69.99
+      "avg": 42.99,
+      "low": 42.98
     },
     {
       "id": 929445,
@@ -75,7 +75,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2026-12-18",
-      "trend": 7,
+      "trend": 6.06,
       "avg": 7.22,
       "low": 7
     },
@@ -105,9 +105,9 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2026-12-15",
-      "trend": 157.91,
+      "trend": 157.67,
       "avg": 145.93,
-      "low": 158.94
+      "low": 157.94
     },
     {
       "id": 927323,
@@ -121,8 +121,8 @@
       "regionReason": "name-marker",
       "added": "2026-12-08",
       "trend": null,
-      "avg": null,
-      "low": null
+      "avg": 49.99,
+      "low": 49.99
     },
     {
       "id": 927324,
@@ -647,7 +647,7 @@
       "added": "2026-11-25",
       "trend": null,
       "avg": null,
-      "low": 39.99
+      "low": 35
     },
     {
       "id": 926198,
@@ -1050,8 +1050,8 @@
       "region": "other",
       "regionReason": "other-region-set",
       "added": "2026-11-23",
-      "trend": null,
-      "avg": null,
+      "trend": 7.99,
+      "avg": 7.99,
       "low": 7.99
     },
     {
@@ -1080,7 +1080,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-11-19",
-      "trend": 40.62,
+      "trend": 40.37,
       "avg": 45.99,
       "low": 36.9
     },
@@ -1097,7 +1097,7 @@
       "added": "2026-11-19",
       "trend": 1049.99,
       "avg": 1249.95,
-      "low": 1049.99
+      "low": 1001
     },
     {
       "id": 924656,
@@ -1155,7 +1155,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-11-19",
-      "trend": 182.25,
+      "trend": 180.92,
       "avg": 210.94,
       "low": 174.98
     },
@@ -1230,7 +1230,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2026-10-23",
-      "trend": 51.43,
+      "trend": 51.44,
       "avg": 58.42,
       "low": 47.99
     },
@@ -1245,7 +1245,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2026-10-23",
-      "trend": 1.52,
+      "trend": 1.51,
       "avg": 2.09,
       "low": 1.5
     },
@@ -1260,9 +1260,9 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-10-21",
-      "trend": 1.83,
-      "avg": 1.64,
-      "low": 1.69
+      "trend": 1.85,
+      "avg": 1.57,
+      "low": 1.65
     },
     {
       "id": 918513,
@@ -1335,8 +1335,8 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-10-21",
-      "trend": 30.2,
-      "avg": 34.75,
+      "trend": 30.17,
+      "avg": 32.98,
       "low": 25.9
     },
     {
@@ -1350,7 +1350,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-10-21",
-      "trend": 34.82,
+      "trend": 34.9,
       "avg": 34.69,
       "low": 34.98
     },
@@ -1365,8 +1365,8 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-10-21",
-      "trend": 57.06,
-      "avg": 59.56,
+      "trend": 56.69,
+      "avg": 58.6,
       "low": 55
     },
     {
@@ -1380,8 +1380,8 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-10-21",
-      "trend": 57.02,
-      "avg": 59.59,
+      "trend": 56.83,
+      "avg": 58.01,
       "low": 53.5
     },
     {
@@ -1395,7 +1395,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-10-21",
-      "trend": 34.65,
+      "trend": 34.84,
       "avg": 34.36,
       "low": 33.79
     },
@@ -1485,7 +1485,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-09-14",
-      "trend": 65.07,
+      "trend": 65.18,
       "avg": 69.17,
       "low": 64.99
     },
@@ -1516,7 +1516,7 @@
       "regionReason": "intl-only-format",
       "added": "2026-08-20",
       "trend": 156.56,
-      "avg": 163.33,
+      "avg": 163,
       "low": 129
     },
     {
@@ -1530,7 +1530,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-08-20",
-      "trend": 1034.9,
+      "trend": 1056.18,
       "avg": 1083.32,
       "low": 400
     },
@@ -1545,7 +1545,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-08-20",
-      "trend": 91.21,
+      "trend": 91.05,
       "avg": 88.34,
       "low": 75.25
     },
@@ -1560,7 +1560,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-08-20",
-      "trend": 38.95,
+      "trend": 38.83,
       "avg": 34.53,
       "low": 30
     },
@@ -1575,8 +1575,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-08-20",
-      "trend": 169.54,
-      "avg": 167.12,
+      "trend": 170.81,
+      "avg": 168.9,
       "low": 85
     },
     {
@@ -1605,7 +1605,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-08-20",
-      "trend": 4.73,
+      "trend": 4.74,
       "avg": 4.69,
       "low": 3.25
     },
@@ -1637,7 +1637,7 @@
       "added": "2026-07-22",
       "trend": 1.12,
       "avg": 1.14,
-      "low": 0.79
+      "low": 0.8
     },
     {
       "id": 898585,
@@ -1652,7 +1652,7 @@
       "added": "2026-07-22",
       "trend": 24.6,
       "avg": 24.45,
-      "low": 22
+      "low": 21.39
     },
     {
       "id": 895748,
@@ -1681,7 +1681,7 @@
       "regionReason": "name-marker",
       "added": "2026-07-03",
       "trend": 21.33,
-      "avg": 19.84,
+      "avg": 20.92,
       "low": 17.5
     },
     {
@@ -1725,9 +1725,9 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2026-07-02",
-      "trend": 54.39,
+      "trend": 54.56,
       "avg": 56.4,
-      "low": 51
+      "low": 49.95
     },
     {
       "id": 895733,
@@ -1755,9 +1755,9 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-07-01",
-      "trend": 73.35,
+      "trend": 74.24,
       "avg": 70.82,
-      "low": 65
+      "low": 69
     },
     {
       "id": 895484,
@@ -1786,7 +1786,7 @@
       "regionReason": "name-marker",
       "added": "2026-06-30",
       "trend": 6.11,
-      "avg": 8.58,
+      "avg": 8.17,
       "low": 8
     },
     {
@@ -1800,7 +1800,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-06-30",
-      "trend": 24.86,
+      "trend": 24.96,
       "avg": 24.81,
       "low": 22.9
     },
@@ -1815,7 +1815,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-06-30",
-      "trend": 45.97,
+      "trend": 46.3,
       "avg": 44.21,
       "low": 41
     },
@@ -1830,8 +1830,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-06-30",
-      "trend": 63.59,
-      "avg": 61.89,
+      "trend": 63.6,
+      "avg": 62.32,
       "low": 40
     },
     {
@@ -1847,7 +1847,7 @@
       "added": "2026-06-29",
       "trend": 24.25,
       "avg": 24.99,
-      "low": 24.99
+      "low": 21.99
     },
     {
       "id": 894254,
@@ -1861,7 +1861,7 @@
       "regionReason": "intl-only-format",
       "added": "2026-06-18",
       "trend": 2.04,
-      "avg": 2.26,
+      "avg": 1.57,
       "low": 0.99
     },
     {
@@ -1875,7 +1875,7 @@
       "region": "international",
       "regionReason": "name-marker",
       "added": "2026-06-10",
-      "trend": 3.65,
+      "trend": 8.26,
       "avg": 4.3,
       "low": 1.95
     },
@@ -1890,9 +1890,9 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2026-06-08",
-      "trend": 112.13,
+      "trend": 113.13,
       "avg": 109.06,
-      "low": 74.9
+      "low": 79.99
     },
     {
       "id": 891136,
@@ -2100,7 +2100,7 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2026-06-02",
-      "trend": 5.25,
+      "trend": 5.29,
       "avg": 4.97,
       "low": 4.3
     },
@@ -2115,7 +2115,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-06-02",
-      "trend": 7.29,
+      "trend": 7.25,
       "avg": 8.62,
       "low": 6.35
     },
@@ -2145,9 +2145,9 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-05-28",
-      "trend": 50.82,
+      "trend": 50.9,
       "avg": 50.93,
-      "low": 45
+      "low": 48
     },
     {
       "id": 889381,
@@ -2206,7 +2206,7 @@
       "regionReason": "name-marker",
       "added": "2026-05-21",
       "trend": 7.55,
-      "avg": 7.97,
+      "avg": 7.98,
       "low": 7
     },
     {
@@ -2265,7 +2265,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-04-30",
-      "trend": 2.04,
+      "trend": 2.07,
       "avg": 2.07,
       "low": 1.5
     },
@@ -2295,7 +2295,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-04-30",
-      "trend": 26.03,
+      "trend": 26.15,
       "avg": 27.07,
       "low": 24.49
     },
@@ -2341,7 +2341,7 @@
       "regionReason": "intl-only-format",
       "added": "2026-04-30",
       "trend": 1135.42,
-      "avg": 1059.5,
+      "avg": 1041.42,
       "low": 900
     },
     {
@@ -2355,7 +2355,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-04-30",
-      "trend": 34.65,
+      "trend": 34.42,
       "avg": 35.51,
       "low": 30
     },
@@ -2370,7 +2370,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-04-30",
-      "trend": 92.29,
+      "trend": 94.34,
       "avg": 90.92,
       "low": 81.5
     },
@@ -2385,7 +2385,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-04-30",
-      "trend": 168.2,
+      "trend": 167.65,
       "avg": 168.24,
       "low": 138.99
     },
@@ -2401,7 +2401,7 @@
       "regionReason": "intl-only-format",
       "added": "2026-04-30",
       "trend": 6.52,
-      "avg": 6.3,
+      "avg": 6.31,
       "low": 4.78
     },
     {
@@ -2415,9 +2415,9 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-04-30",
-      "trend": 5.02,
+      "trend": 4.98,
       "avg": 5.01,
-      "low": 3
+      "low": 3.5
     },
     {
       "id": 883954,
@@ -2445,7 +2445,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2026-04-17",
-      "trend": 53.16,
+      "trend": 53.17,
       "avg": 54.09,
       "low": 42.99
     },
@@ -2460,7 +2460,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2026-04-17",
-      "trend": 2.14,
+      "trend": 2.11,
       "avg": 1.94,
       "low": 1.4
     },
@@ -2475,7 +2475,7 @@
       "region": "international",
       "regionReason": "name-marker",
       "added": "2026-04-10",
-      "trend": 17.46,
+      "trend": 17.86,
       "avg": 18.79,
       "low": 15
     },
@@ -2491,7 +2491,7 @@
       "regionReason": "intl-only-format",
       "added": "2026-04-09",
       "trend": 1.8,
-      "avg": 1.5,
+      "avg": 1.61,
       "low": 1
     },
     {
@@ -2550,8 +2550,8 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-03-31",
-      "trend": 2.4,
-      "avg": 2.24,
+      "trend": 2.24,
+      "avg": 2.17,
       "low": 1.49
     },
     {
@@ -2565,7 +2565,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-03-31",
-      "trend": 35.44,
+      "trend": 35.35,
       "avg": 35.55,
       "low": 30
     },
@@ -2641,7 +2641,7 @@
       "regionReason": "intl-only-format",
       "added": "2026-03-12",
       "trend": 1024.6,
-      "avg": 975,
+      "avg": 983.33,
       "low": 800
     },
     {
@@ -2655,7 +2655,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-03-12",
-      "trend": 35.28,
+      "trend": 35.07,
       "avg": 36.62,
       "low": 26
     },
@@ -2670,7 +2670,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-03-12",
-      "trend": 75.24,
+      "trend": 74.61,
       "avg": 78.16,
       "low": 80
     },
@@ -2700,7 +2700,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-03-12",
-      "trend": 169.7,
+      "trend": 170.23,
       "avg": 170.15,
       "low": 120
     },
@@ -2715,9 +2715,9 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-03-12",
-      "trend": 4.58,
+      "trend": 4.61,
       "avg": 4.67,
-      "low": 3.7
+      "low": 3.99
     },
     {
       "id": 876650,
@@ -2775,7 +2775,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-02-19",
-      "trend": 708.7,
+      "trend": 711.74,
       "avg": 742.79,
       "low": 480
     },
@@ -2790,7 +2790,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2026-02-17",
-      "trend": 2.28,
+      "trend": 2.11,
       "avg": 3.53,
       "low": 1.25
     },
@@ -2807,7 +2807,7 @@
       "added": "2026-02-17",
       "trend": 1.37,
       "avg": 1.18,
-      "low": 0.99
+      "low": 0.9
     },
     {
       "id": 873181,
@@ -2835,7 +2835,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2026-02-17",
-      "trend": 56.54,
+      "trend": 58,
       "avg": 50.31,
       "low": 41.49
     },
@@ -2865,9 +2865,9 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-02-17",
-      "trend": 22.62,
+      "trend": 22.34,
       "avg": 22.55,
-      "low": 19.5
+      "low": 19.99
     },
     {
       "id": 873185,
@@ -2881,7 +2881,7 @@
       "regionReason": "name-marker",
       "added": "2026-02-17",
       "trend": 35.84,
-      "avg": 37.58,
+      "avg": 36.66,
       "low": 33.59
     },
     {
@@ -2925,7 +2925,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2026-01-13",
-      "trend": 27.24,
+      "trend": 30.16,
       "avg": 27.35,
       "low": 24.9
     },
@@ -3045,7 +3045,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-01-08",
-      "trend": 35.59,
+      "trend": 35.39,
       "avg": 37.3,
       "low": 27.5
     },
@@ -3075,7 +3075,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-01-08",
-      "trend": 171.99,
+      "trend": 172.39,
       "avg": 172.28,
       "low": 127.9
     },
@@ -3090,7 +3090,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-01-08",
-      "trend": 5.56,
+      "trend": 5.42,
       "avg": 4.96,
       "low": 4
     },
@@ -3105,7 +3105,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2026-01-08",
-      "trend": 5.01,
+      "trend": 4.96,
       "avg": 5.01,
       "low": 3.5
     },
@@ -3120,7 +3120,7 @@
       "region": "international",
       "regionReason": "name-marker",
       "added": "2025-12-29",
-      "trend": 3.5,
+      "trend": 3.59,
       "avg": 3.12,
       "low": 1.2
     },
@@ -3150,8 +3150,8 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-12-22",
-      "trend": 50.03,
-      "avg": 51.65,
+      "trend": 48.83,
+      "avg": 52.36,
       "low": 36.95
     },
     {
@@ -3165,9 +3165,9 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-12-22",
-      "trend": 1.96,
-      "avg": 3.84,
-      "low": 0.9
+      "trend": 1.78,
+      "avg": 3.78,
+      "low": 1
     },
     {
       "id": 862435,
@@ -3211,8 +3211,8 @@
       "regionReason": "name-marker",
       "added": "2025-12-08",
       "trend": 23.96,
-      "avg": 23.09,
-      "low": 22.79
+      "avg": 23.2,
+      "low": 22.76
     },
     {
       "id": 862203,
@@ -3225,7 +3225,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-12-08",
-      "trend": 39.54,
+      "trend": 39.58,
       "avg": 38.64,
       "low": 37.89
     },
@@ -3241,8 +3241,8 @@
       "regionReason": "name-marker",
       "added": "2025-12-08",
       "trend": 1.96,
-      "avg": 1.92,
-      "low": 1.89
+      "avg": 2,
+      "low": 1.3
     },
     {
       "id": 862205,
@@ -3375,7 +3375,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-11-20",
-      "trend": 10.15,
+      "trend": 10.2,
       "avg": 9.84,
       "low": 6.9
     },
@@ -3390,7 +3390,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-11-20",
-      "trend": 69.05,
+      "trend": 69.01,
       "avg": 70.35,
       "low": 38.39
     },
@@ -3436,7 +3436,7 @@
       "regionReason": "intl-only-format",
       "added": "2025-11-13",
       "trend": 1.8,
-      "avg": 1.97,
+      "avg": 1.99,
       "low": 0.75
     },
     {
@@ -3510,7 +3510,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-11-10",
-      "trend": 78.36,
+      "trend": 78.79,
       "avg": 77.01,
       "low": 62.9
     },
@@ -3525,7 +3525,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-11-10",
-      "trend": 6.56,
+      "trend": 6.42,
       "avg": 5.97,
       "low": 4.99
     },
@@ -3540,7 +3540,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-10-28",
-      "trend": 23.91,
+      "trend": 23.61,
       "avg": 23.85,
       "low": 22.95
     },
@@ -3722,7 +3722,7 @@
       "added": "2025-09-30",
       "trend": null,
       "avg": null,
-      "low": null
+      "low": 9.5
     },
     {
       "id": 850981,
@@ -3736,7 +3736,7 @@
       "regionReason": "intl-only-format",
       "added": "2025-09-25",
       "trend": 0.02,
-      "avg": 2.48,
+      "avg": 2.42,
       "low": 0.99
     },
     {
@@ -3780,9 +3780,9 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-09-04",
-      "trend": 6.28,
+      "trend": 6.36,
       "avg": 6.26,
-      "low": 5
+      "low": 4.2
     },
     {
       "id": 846730,
@@ -3796,7 +3796,7 @@
       "regionReason": "intl-only-format",
       "added": "2025-09-04",
       "trend": 9.52,
-      "avg": 9.09,
+      "avg": 9.23,
       "low": 6
     },
     {
@@ -3840,8 +3840,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-09-04",
-      "trend": 57.21,
-      "avg": 57.69,
+      "trend": 55.06,
+      "avg": 55.41,
       "low": 39.9
     },
     {
@@ -3855,7 +3855,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-09-04",
-      "trend": 107.06,
+      "trend": 107.5,
       "avg": 108.37,
       "low": 99
     },
@@ -3870,8 +3870,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-09-04",
-      "trend": 300.37,
-      "avg": 266.7,
+      "trend": 301.26,
+      "avg": 276.55,
       "low": 145
     },
     {
@@ -3900,9 +3900,9 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-09-01",
-      "trend": 60.74,
+      "trend": 60.7,
       "avg": 60.71,
-      "low": 55
+      "low": 53
     },
     {
       "id": 845909,
@@ -3917,7 +3917,7 @@
       "added": "2025-09-01",
       "trend": 3.53,
       "avg": 3.52,
-      "low": 1.99
+      "low": 2.15
     },
     {
       "id": 845910,
@@ -3930,7 +3930,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-09-01",
-      "trend": 63.17,
+      "trend": 63.42,
       "avg": 64.35,
       "low": 41.99
     },
@@ -3945,9 +3945,9 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-09-01",
-      "trend": 2.19,
+      "trend": 2.17,
       "avg": 2.02,
-      "low": 1.5
+      "low": 1
     },
     {
       "id": 845726,
@@ -4005,7 +4005,7 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2025-08-11",
-      "trend": 20.42,
+      "trend": 20.32,
       "avg": 19.75,
       "low": 19.49
     },
@@ -4020,8 +4020,8 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-07-30",
-      "trend": 29.96,
-      "avg": 29.94,
+      "trend": 30.19,
+      "avg": 30.4,
       "low": 24.65
     },
     {
@@ -4125,7 +4125,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-07-17",
-      "trend": 775.34,
+      "trend": 777.51,
       "avg": 760.66,
       "low": 598
     },
@@ -4170,7 +4170,7 @@
       "region": "international",
       "regionReason": "name-marker",
       "added": "2025-07-14",
-      "trend": 4.76,
+      "trend": 4.75,
       "avg": 5.66,
       "low": 1.7
     },
@@ -4216,8 +4216,8 @@
       "regionReason": "intl-only-format",
       "added": "2025-07-11",
       "trend": 96.45,
-      "avg": 94.67,
-      "low": 96
+      "avg": 95.79,
+      "low": 91.99
     },
     {
       "id": 834826,
@@ -4230,7 +4230,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-07-11",
-      "trend": 51.22,
+      "trend": 53.14,
       "avg": 52.27,
       "low": 35
     },
@@ -4246,7 +4246,7 @@
       "regionReason": "intl-only-format",
       "added": "2025-07-11",
       "trend": 310.45,
-      "avg": 305.77,
+      "avg": 307.55,
       "low": 260
     },
     {
@@ -4275,7 +4275,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-07-11",
-      "trend": 6.22,
+      "trend": 6.31,
       "avg": 5.43,
       "low": 3.99
     },
@@ -4290,8 +4290,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-07-11",
-      "trend": 194.69,
-      "avg": 186.24,
+      "trend": 193.79,
+      "avg": 188.15,
       "low": 150
     },
     {
@@ -4350,7 +4350,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-06-30",
-      "trend": 52.91,
+      "trend": 52.89,
       "avg": 54.6,
       "low": 39.5
     },
@@ -4365,7 +4365,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-06-30",
-      "trend": 49.52,
+      "trend": 48.93,
       "avg": 53.81,
       "low": 39.5
     },
@@ -4381,7 +4381,7 @@
       "regionReason": "fallback",
       "added": "2025-06-30",
       "trend": 1.65,
-      "avg": 1.61,
+      "avg": 1.6,
       "low": 1
     },
     {
@@ -4395,9 +4395,9 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-06-30",
-      "trend": 1.63,
-      "avg": 1.7,
-      "low": 1.19
+      "trend": 1.75,
+      "avg": 1.67,
+      "low": 1.25
     },
     {
       "id": 829946,
@@ -4440,7 +4440,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-06-11",
-      "trend": 3.51,
+      "trend": 3.39,
       "avg": 3.18,
       "low": 2.25
     },
@@ -4531,7 +4531,7 @@
       "regionReason": "name-marker",
       "added": "2025-06-11",
       "trend": 50.39,
-      "avg": 51.16,
+      "avg": 51.04,
       "low": 46.99
     },
     {
@@ -4545,9 +4545,9 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-06-11",
-      "trend": 42.98,
+      "trend": 43.33,
       "avg": 35.64,
-      "low": 38
+      "low": 29
     },
     {
       "id": 829956,
@@ -4560,8 +4560,8 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-06-11",
-      "trend": 89.27,
-      "avg": 90.96,
+      "trend": 89.44,
+      "avg": 89.5,
       "low": 80
     },
     {
@@ -4575,9 +4575,9 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-06-11",
-      "trend": 40.16,
+      "trend": 40.62,
       "avg": 38.27,
-      "low": 28.89
+      "low": 29
     },
     {
       "id": 829958,
@@ -4590,7 +4590,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-06-11",
-      "trend": 91.38,
+      "trend": 90.6,
       "avg": 90.87,
       "low": 79.99
     },
@@ -4665,8 +4665,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-05-07",
-      "trend": 12.92,
-      "avg": 12.89,
+      "trend": 12.81,
+      "avg": 12.98,
       "low": 6.9
     },
     {
@@ -4680,8 +4680,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-05-07",
-      "trend": 13.17,
-      "avg": 13.06,
+      "trend": 13.29,
+      "avg": 13.33,
       "low": 7.49
     },
     {
@@ -4695,7 +4695,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-05-07",
-      "trend": 74.58,
+      "trend": 73.68,
       "avg": 74.22,
       "low": 40
     },
@@ -4710,7 +4710,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-05-07",
-      "trend": 71.66,
+      "trend": 71.04,
       "avg": 69.45,
       "low": 39
     },
@@ -4740,7 +4740,7 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2025-05-05",
-      "trend": 60.95,
+      "trend": 61.64,
       "avg": 68.18,
       "low": 44.5
     },
@@ -4755,7 +4755,7 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2025-05-05",
-      "trend": 56.76,
+      "trend": 57.83,
       "avg": 69.31,
       "low": 44.99
     },
@@ -4800,7 +4800,7 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2025-05-05",
-      "trend": 3.38,
+      "trend": 3.8,
       "avg": 3.74,
       "low": 2.5
     },
@@ -4950,9 +4950,9 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-04-16",
-      "trend": 59.94,
+      "trend": 60.02,
       "avg": 60.69,
-      "low": 59.7
+      "low": 58.99
     },
     {
       "id": 821701,
@@ -4995,7 +4995,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-04-16",
-      "trend": 4.12,
+      "trend": 4.09,
       "avg": 4.04,
       "low": 2.95
     },
@@ -5025,9 +5025,9 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-03-27",
-      "trend": 41.18,
+      "trend": 41.43,
       "avg": 37.54,
-      "low": 28.89
+      "low": 28.9
     },
     {
       "id": 819064,
@@ -5085,9 +5085,9 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-03-24",
-      "trend": 7.05,
+      "trend": 7.07,
       "avg": 6.83,
-      "low": 4.45
+      "low": 4.9
     },
     {
       "id": 818571,
@@ -5145,7 +5145,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-03-24",
-      "trend": 285.84,
+      "trend": 285.26,
       "avg": 278.43,
       "low": 179.99
     },
@@ -5160,7 +5160,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-03-24",
-      "trend": 127.12,
+      "trend": 127.8,
       "avg": 123,
       "low": 109.9
     },
@@ -5175,7 +5175,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-03-24",
-      "trend": 1849.34,
+      "trend": 1867.74,
       "avg": 1878.87,
       "low": 1050
     },
@@ -5192,7 +5192,7 @@
       "added": "2025-03-24",
       "trend": 315.95,
       "avg": 190,
-      "low": 214.99
+      "low": 210
     },
     {
       "id": 818578,
@@ -5205,7 +5205,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-03-24",
-      "trend": 66.83,
+      "trend": 66.95,
       "avg": 64.21,
       "low": 55
     },
@@ -5220,7 +5220,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-03-21",
-      "trend": 2.59,
+      "trend": 2.51,
       "avg": 2.19,
       "low": 1.23
     },
@@ -5235,7 +5235,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-03-21",
-      "trend": 70.55,
+      "trend": 66.89,
       "avg": 69.91,
       "low": 35
     },
@@ -5370,7 +5370,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-02-07",
-      "trend": 2.32,
+      "trend": 2.24,
       "avg": 1.77,
       "low": 1.35
     },
@@ -5385,7 +5385,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-02-07",
-      "trend": 56.63,
+      "trend": 56.11,
       "avg": 54.4,
       "low": 37.99
     },
@@ -5445,7 +5445,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-01-10",
-      "trend": 7.08,
+      "trend": 7.13,
       "avg": 6.27,
       "low": 4.99
     },
@@ -5490,7 +5490,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2025-01-10",
-      "trend": 189.24,
+      "trend": 187.54,
       "avg": 184.04,
       "low": 134
     },
@@ -5595,7 +5595,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2025-01-03",
-      "trend": 1.73,
+      "trend": 1.71,
       "avg": 1.97,
       "low": 1.34
     },
@@ -5700,7 +5700,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2025-01-03",
-      "trend": 124.54,
+      "trend": 125.76,
       "avg": 125,
       "low": 109.9
     },
@@ -6496,8 +6496,8 @@
       "regionReason": "fallback",
       "added": "2024-11-14",
       "trend": 2066.23,
-      "avg": 2332,
-      "low": 1984.95
+      "avg": 1987.48,
+      "low": 2000
     },
     {
       "id": 800357,
@@ -6675,7 +6675,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-11-05",
-      "trend": 13.43,
+      "trend": 13.55,
       "avg": 12.47,
       "low": 7.99
     },
@@ -6690,9 +6690,9 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-11-05",
-      "trend": 79.45,
+      "trend": 80.09,
       "avg": 77.57,
-      "low": 44.98
+      "low": 44
     },
     {
       "id": 798925,
@@ -6750,7 +6750,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2024-10-25",
-      "trend": 7.61,
+      "trend": 7.77,
       "avg": 7.46,
       "low": 5.9
     },
@@ -6765,7 +6765,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2024-10-25",
-      "trend": 85.95,
+      "trend": 86.34,
       "avg": 86.8,
       "low": 59.99
     },
@@ -6840,7 +6840,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2024-09-23",
-      "trend": 3.16,
+      "trend": 2.96,
       "avg": 2.89,
       "low": 1.5
     },
@@ -6855,7 +6855,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2024-09-23",
-      "trend": 52.47,
+      "trend": 50.22,
       "avg": 59.72,
       "low": 42
     },
@@ -6915,7 +6915,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2024-09-10",
-      "trend": 80.75,
+      "trend": 80.86,
       "avg": 81.47,
       "low": 69
     },
@@ -7050,7 +7050,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-08-23",
-      "trend": 7.53,
+      "trend": 7.73,
       "avg": 6.77,
       "low": 4
     },
@@ -7065,7 +7065,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-08-23",
-      "trend": 18.8,
+      "trend": 17.91,
       "avg": 8.32,
       "low": 7
     },
@@ -7110,7 +7110,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-08-23",
-      "trend": 240.76,
+      "trend": 244.92,
       "avg": 239.56,
       "low": 150
     },
@@ -7185,7 +7185,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-08-23",
-      "trend": 68.83,
+      "trend": 67.99,
       "avg": 55,
       "low": 40
     },
@@ -7365,7 +7365,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2024-08-02",
-      "trend": 2,
+      "trend": 1.98,
       "avg": 2.08,
       "low": 1.6
     },
@@ -7380,7 +7380,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2024-08-02",
-      "trend": 46.67,
+      "trend": 43.82,
       "avg": 51.11,
       "low": 38
     },
@@ -7440,9 +7440,9 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2024-07-29",
-      "trend": 11.44,
-      "avg": 15,
-      "low": 9.99
+      "trend": 12.78,
+      "avg": 9.99,
+      "low": 13.5
     },
     {
       "id": 780109,
@@ -7502,7 +7502,7 @@
       "added": "2024-07-24",
       "trend": 41.53,
       "avg": 40.48,
-      "low": 37.95
+      "low": 39.99
     },
     {
       "id": 780116,
@@ -7605,7 +7605,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2024-07-24",
-      "trend": 36.9,
+      "trend": 37.54,
       "avg": 37.48,
       "low": 37.36
     },
@@ -7620,7 +7620,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2024-07-24",
-      "trend": 37.31,
+      "trend": 37.25,
       "avg": 37.62,
       "low": 37.31
     },
@@ -7695,9 +7695,9 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2024-07-24",
-      "trend": 1.88,
-      "avg": 1.85,
-      "low": 1.69
+      "trend": 1.86,
+      "avg": 1.89,
+      "low": 1.7
     },
     {
       "id": 780134,
@@ -7740,7 +7740,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2024-07-24",
-      "trend": 51.68,
+      "trend": 50.68,
       "avg": 50.16,
       "low": 45
     },
@@ -8070,7 +8070,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2024-07-23",
-      "trend": 66.74,
+      "trend": 68.69,
       "avg": 66.48,
       "low": 65
     },
@@ -8085,7 +8085,7 @@
       "region": "chinese",
       "regionReason": "name-marker",
       "added": "2024-07-23",
-      "trend": 56.11,
+      "trend": 55.74,
       "avg": 53.32,
       "low": 48
     },
@@ -8235,7 +8235,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-06-28",
-      "trend": 7.91,
+      "trend": 8.16,
       "avg": 7.24,
       "low": 3.95
     },
@@ -8295,7 +8295,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-06-28",
-      "trend": 258.4,
+      "trend": 247.35,
       "avg": 245.39,
       "low": 149
     },
@@ -8355,7 +8355,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-06-28",
-      "trend": 61.55,
+      "trend": 62.91,
       "avg": 59.72,
       "low": 39
     },
@@ -8385,7 +8385,7 @@
       "region": "international",
       "regionReason": "name-marker",
       "added": "2024-06-24",
-      "trend": 2.36,
+      "trend": 2.27,
       "avg": 2.45,
       "low": 1
     },
@@ -8415,7 +8415,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2024-06-03",
-      "trend": 2.04,
+      "trend": 2.02,
       "avg": 1.89,
       "low": 1.5
     },
@@ -8430,7 +8430,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2024-06-03",
-      "trend": 45.75,
+      "trend": 45.99,
       "avg": 49.51,
       "low": 41.95
     },
@@ -8475,7 +8475,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-05-17",
-      "trend": 6.8,
+      "trend": 6.83,
       "avg": 6.49,
       "low": 4.9
     },
@@ -8850,7 +8850,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2024-03-16",
-      "trend": 2.73,
+      "trend": 2.85,
       "avg": 2.29,
       "low": 1.75
     },
@@ -8880,7 +8880,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-03-16",
-      "trend": 7.08,
+      "trend": 6.93,
       "avg": 6.74,
       "low": 4
     },
@@ -8895,7 +8895,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-03-16",
-      "trend": 9.96,
+      "trend": 9.38,
       "avg": 8.28,
       "low": 5.19
     },
@@ -8940,7 +8940,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-03-16",
-      "trend": 58.32,
+      "trend": 58.04,
       "avg": 53.41,
       "low": 34.95
     },
@@ -9000,7 +9000,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2024-02-19",
-      "trend": 11.03,
+      "trend": 9.33,
       "avg": 2.1,
       "low": 1.5
     },
@@ -9015,7 +9015,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2024-02-19",
-      "trend": 61.32,
+      "trend": 59.81,
       "avg": 62.12,
       "low": 39.99
     },
@@ -9045,7 +9045,7 @@
       "region": "international",
       "regionReason": "name-marker",
       "added": "2024-02-02",
-      "trend": 5.59,
+      "trend": 5.5,
       "avg": 5.32,
       "low": 2.99
     },
@@ -9090,7 +9090,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2024-01-11",
-      "trend": 7.47,
+      "trend": 7.39,
       "avg": 7.35,
       "low": 5
     },
@@ -9152,7 +9152,7 @@
       "added": "2024-01-11",
       "trend": 121.49,
       "avg": 116.23,
-      "low": 110
+      "low": 115
     },
     {
       "id": 750405,
@@ -9225,9 +9225,9 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2024-01-05",
-      "trend": 3.55,
-      "avg": 7.5,
-      "low": 7.95
+      "trend": 3.66,
+      "avg": 7.95,
+      "low": 14.9
     },
     {
       "id": 749453,
@@ -9300,7 +9300,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-11-16",
-      "trend": 21.2,
+      "trend": 21.41,
       "avg": 18.94,
       "low": 9.9
     },
@@ -9315,7 +9315,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-11-16",
-      "trend": 120.65,
+      "trend": 117.25,
       "avg": 110.95,
       "low": 69.99
     },
@@ -9331,7 +9331,7 @@
       "regionReason": "name-marker",
       "added": "2023-10-20",
       "trend": 3,
-      "avg": 2.66,
+      "avg": 2.97,
       "low": 2
     },
     {
@@ -9345,7 +9345,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2023-10-20",
-      "trend": 9.91,
+      "trend": 10.9,
       "avg": 10.6,
       "low": 6.5
     },
@@ -9360,9 +9360,9 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2023-10-20",
-      "trend": 91.07,
+      "trend": 90.82,
       "avg": 92.07,
-      "low": 82.13
+      "low": 82.99
     },
     {
       "id": 732593,
@@ -9405,7 +9405,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2023-09-12",
-      "trend": 65.29,
+      "trend": 65.5,
       "avg": 63.72,
       "low": 50
     },
@@ -9421,7 +9421,7 @@
       "regionReason": "fallback",
       "added": "2023-09-12",
       "trend": 65.49,
-      "avg": 61.52,
+      "avg": 61.09,
       "low": 49.5
     },
     {
@@ -9525,7 +9525,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-08-21",
-      "trend": 5.74,
+      "trend": 5.86,
       "avg": 5.15,
       "low": 3.85
     },
@@ -9570,7 +9570,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-08-21",
-      "trend": 7.08,
+      "trend": 7.05,
       "avg": 7.25,
       "low": 6
     },
@@ -9767,7 +9767,7 @@
       "added": "2023-06-22",
       "trend": 82.59,
       "avg": 95.74,
-      "low": 64.9
+      "low": 62.99
     },
     {
       "id": 719694,
@@ -9780,7 +9780,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-06-21",
-      "trend": 23.58,
+      "trend": 23.4,
       "avg": 23.31,
       "low": 17.9
     },
@@ -9795,7 +9795,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-06-21",
-      "trend": 135.4,
+      "trend": 134.66,
       "avg": 127.22,
       "low": 77.9
     },
@@ -9810,7 +9810,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2023-06-14",
-      "trend": 208,
+      "trend": 205.23,
       "avg": 215.72,
       "low": 155
     },
@@ -9840,7 +9840,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-05-30",
-      "trend": 9.6,
+      "trend": 9.37,
       "avg": 10.12,
       "low": 5.48
     },
@@ -9945,7 +9945,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2023-05-26",
-      "trend": 86.74,
+      "trend": 85.36,
       "avg": 90.1,
       "low": 84.49
     },
@@ -9960,7 +9960,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-05-26",
-      "trend": 251.6,
+      "trend": 249.91,
       "avg": 236.15,
       "low": 175
     },
@@ -9975,7 +9975,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-05-26",
-      "trend": 6.87,
+      "trend": 7.02,
       "avg": 6.9,
       "low": 4.27
     },
@@ -10020,8 +10020,8 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2023-04-05",
-      "trend": 11.96,
-      "avg": 11.2,
+      "trend": 12.23,
+      "avg": 11.68,
       "low": 9
     },
     {
@@ -10035,7 +10035,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-03-26",
-      "trend": 11.31,
+      "trend": 11.1,
       "avg": 12.71,
       "low": 5.9
     },
@@ -10066,7 +10066,7 @@
       "regionReason": "intl-only-format",
       "added": "2023-03-26",
       "trend": 1.87,
-      "avg": 1.82,
+      "avg": 1.68,
       "low": 0.8
     },
     {
@@ -10080,7 +10080,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-03-26",
-      "trend": 2032.13,
+      "trend": 2023.08,
       "avg": 1973.56,
       "low": 990
     },
@@ -10141,7 +10141,7 @@
       "regionReason": "intl-only-format",
       "added": "2023-03-24",
       "trend": 6.81,
-      "avg": 6.66,
+      "avg": 6.87,
       "low": 3.5
     },
     {
@@ -10155,8 +10155,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-03-24",
-      "trend": 247.55,
-      "avg": 277.11,
+      "trend": 248.66,
+      "avg": 266.31,
       "low": 155.9
     },
     {
@@ -10171,7 +10171,7 @@
       "regionReason": "fallback",
       "added": "2023-03-21",
       "trend": 2.22,
-      "avg": 1.98,
+      "avg": 1.79,
       "low": 1.5
     },
     {
@@ -10185,8 +10185,8 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2023-03-21",
-      "trend": 2.75,
-      "avg": 2.42,
+      "trend": 2.77,
+      "avg": 2.39,
       "low": 1.5
     },
     {
@@ -10201,7 +10201,7 @@
       "regionReason": "fallback",
       "added": "2023-03-21",
       "trend": 59.38,
-      "avg": 56.71,
+      "avg": 57.66,
       "low": 50
     },
     {
@@ -10215,8 +10215,8 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2023-03-21",
-      "trend": 64.2,
-      "avg": 66.67,
+      "trend": 66.62,
+      "avg": 67.92,
       "low": 54
     },
     {
@@ -10231,7 +10231,7 @@
       "regionReason": "name-marker",
       "added": "2023-03-20",
       "trend": 29.21,
-      "avg": 34.99,
+      "avg": 35.37,
       "low": 12
     },
     {
@@ -10306,7 +10306,7 @@
       "regionReason": "fallback",
       "added": "2023-02-03",
       "trend": 78.74,
-      "avg": 83.19,
+      "avg": 82.66,
       "low": 50
     },
     {
@@ -10321,7 +10321,7 @@
       "regionReason": "fallback",
       "added": "2023-02-03",
       "trend": 4.41,
-      "avg": 3.38,
+      "avg": 3.32,
       "low": 1.13
     },
     {
@@ -10337,7 +10337,7 @@
       "added": "2023-01-19",
       "trend": 3.46,
       "avg": 3.24,
-      "low": 3.49
+      "low": 3.48
     },
     {
       "id": 691717,
@@ -10365,7 +10365,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-01-16",
-      "trend": 5.85,
+      "trend": 5.92,
       "avg": 5.64,
       "low": 3.9
     },
@@ -10410,7 +10410,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-01-16",
-      "trend": 8.96,
+      "trend": 8.8,
       "avg": 8.41,
       "low": 6.5
     },
@@ -10425,7 +10425,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2023-01-16",
-      "trend": 196.97,
+      "trend": 191.01,
       "avg": 197.13,
       "low": 140
     },
@@ -10950,7 +10950,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2022-11-04",
-      "trend": 24.21,
+      "trend": 24.53,
       "avg": 23.35,
       "low": 15
     },
@@ -10965,7 +10965,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2022-10-28",
-      "trend": 144.9,
+      "trend": 145.39,
       "avg": 142.36,
       "low": 126
     },
@@ -10982,7 +10982,7 @@
       "added": "2022-10-28",
       "trend": 12.74,
       "avg": 12.21,
-      "low": 10
+      "low": 11
     },
     {
       "id": 679459,
@@ -11010,7 +11010,7 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2022-10-11",
-      "trend": 3.86,
+      "trend": 3.84,
       "avg": 3.86,
       "low": 3.75
     },
@@ -11115,7 +11115,7 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2022-10-11",
-      "trend": 3.21,
+      "trend": 3.25,
       "avg": 3,
       "low": 2.99
     },
@@ -11160,8 +11160,8 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2022-10-11",
-      "trend": 4.77,
-      "avg": 5,
+      "trend": 4.79,
+      "avg": 4.99,
       "low": 4.99
     },
     {
@@ -11175,7 +11175,7 @@
       "region": "japanese",
       "regionReason": "name-marker",
       "added": "2022-10-07",
-      "trend": 3.22,
+      "trend": 3.18,
       "avg": 3.19,
       "low": 2.85
     },
@@ -11205,7 +11205,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2022-09-19",
-      "trend": 1.76,
+      "trend": 1.78,
       "avg": 1.97,
       "low": 1.9
     },
@@ -11235,7 +11235,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2022-09-13",
-      "trend": 17.71,
+      "trend": 17.78,
       "avg": 17.77,
       "low": 9
     },
@@ -11250,7 +11250,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2022-09-13",
-      "trend": 14.37,
+      "trend": 14.46,
       "avg": 14.26,
       "low": 7.9
     },
@@ -11370,7 +11370,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2022-09-13",
-      "trend": 14.07,
+      "trend": 13.74,
       "avg": 13.97,
       "low": 13
     },
@@ -11415,7 +11415,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2022-09-13",
-      "trend": 12.99,
+      "trend": 13.36,
       "avg": 15.06,
       "low": 9.9
     },
@@ -11430,7 +11430,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2022-09-13",
-      "trend": 9.63,
+      "trend": 9.66,
       "avg": 9.47,
       "low": 8.95
     },
@@ -11625,7 +11625,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2022-08-25",
-      "trend": 10.89,
+      "trend": 10.86,
       "avg": 10.39,
       "low": 4.95
     },
@@ -11670,9 +11670,9 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2022-08-25",
-      "trend": 393.82,
+      "trend": 389.71,
       "avg": 375.67,
-      "low": 215
+      "low": 224.99
     },
     {
       "id": 672334,
@@ -12015,7 +12015,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2022-06-24",
-      "trend": 486.25,
+      "trend": 496.03,
       "avg": 437.48,
       "low": 300
     },
@@ -12030,9 +12030,9 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2022-06-24",
-      "trend": 10.14,
+      "trend": 10.1,
       "avg": 11.68,
-      "low": 6
+      "low": 7.48
     },
     {
       "id": 665545,
@@ -12075,7 +12075,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2022-06-24",
-      "trend": 177.51,
+      "trend": 169.12,
       "avg": 183.84,
       "low": 120
     },
@@ -12090,7 +12090,7 @@
       "region": "japanese",
       "regionReason": "jp-only-format",
       "added": "2022-06-20",
-      "trend": 92.83,
+      "trend": 93.88,
       "avg": 99.74,
       "low": 64.99
     },
@@ -12137,7 +12137,7 @@
       "added": "2022-04-26",
       "trend": 5.31,
       "avg": 6,
-      "low": 3.98
+      "low": 3.8
     },
     {
       "id": 652085,
@@ -12375,7 +12375,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2022-03-09",
-      "trend": 299.67,
+      "trend": 291.58,
       "avg": 316.32,
       "low": 198.99
     },
@@ -12422,7 +12422,7 @@
       "added": "2022-03-04",
       "trend": 2.87,
       "avg": 1.99,
-      "low": 1.99
+      "low": 1.98
     },
     {
       "id": 611245,
@@ -12465,7 +12465,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2022-02-21",
-      "trend": 74.19,
+      "trend": 73.72,
       "avg": 72.41,
       "low": 59.99
     },
@@ -12885,9 +12885,9 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2022-01-07",
-      "trend": 96.94,
+      "trend": 96.57,
       "avg": 92.77,
-      "low": 62.9
+      "low": 60
     },
     {
       "id": 588160,
@@ -12990,7 +12990,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2021-12-29",
-      "trend": 7.59,
+      "trend": 7.92,
       "avg": 9.49,
       "low": 5
     },
@@ -13065,7 +13065,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2021-11-05",
-      "trend": 463.75,
+      "trend": 471.15,
       "avg": 432.65,
       "low": 329
     },
@@ -13080,7 +13080,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2021-11-05",
-      "trend": 9.95,
+      "trend": 10.18,
       "avg": 9.8,
       "low": 5.49
     },
@@ -13140,7 +13140,7 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2021-10-04",
-      "trend": 133.61,
+      "trend": 136.99,
       "avg": 115.3,
       "low": 85
     },
@@ -13185,9 +13185,9 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2021-08-30",
-      "trend": 13.24,
+      "trend": 13.21,
       "avg": 12.99,
-      "low": 10
+      "low": 9.85
     },
     {
       "id": 574592,
@@ -13262,7 +13262,7 @@
       "added": "2021-08-02",
       "trend": 9.43,
       "avg": 9.47,
-      "low": 5.99
+      "low": 4.9
     },
     {
       "id": 570885,
@@ -13291,7 +13291,7 @@
       "regionReason": "fallback",
       "added": "2021-06-25",
       "trend": 15.33,
-      "avg": 18.41,
+      "avg": 18.24,
       "low": 9.64
     },
     {
@@ -13305,8 +13305,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2021-06-25",
-      "trend": 27,
-      "avg": 26.39,
+      "trend": 25.98,
+      "avg": 26.19,
       "low": 20
     },
     {
@@ -13366,7 +13366,7 @@
       "regionReason": "fallback",
       "added": "2021-06-11",
       "trend": 178.94,
-      "avg": 110.99,
+      "avg": 108.3,
       "low": 102
     },
     {
@@ -13380,8 +13380,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2021-06-10",
-      "trend": 46.04,
-      "avg": 32.44,
+      "trend": 43.96,
+      "avg": 35.44,
       "low": 16.5
     },
     {
@@ -13395,8 +13395,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2021-06-10",
-      "trend": 1615.91,
-      "avg": 1701.46,
+      "trend": 1596.12,
+      "avg": 1731.69,
       "low": 1059.99
     },
     {
@@ -14446,7 +14446,7 @@
       "regionReason": "fallback",
       "added": "2021-05-14",
       "trend": 6.02,
-      "avg": 5.99,
+      "avg": 5.78,
       "low": 3.5
     },
     {
@@ -14461,7 +14461,7 @@
       "regionReason": "fallback",
       "added": "2021-05-14",
       "trend": 105.92,
-      "avg": 224.75,
+      "avg": 233.73,
       "low": 165
     },
     {
@@ -14507,7 +14507,7 @@
       "added": "2021-05-06",
       "trend": 26.6,
       "avg": 49,
-      "low": 26.5
+      "low": 25.99
     },
     {
       "id": 563277,
@@ -14970,8 +14970,8 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2021-05-06",
-      "trend": 4.25,
-      "avg": 3.48,
+      "trend": 4.42,
+      "avg": 4.17,
       "low": 3.2
     },
     {
@@ -15076,7 +15076,7 @@
       "regionReason": "intl-only-format",
       "added": "2021-05-06",
       "trend": 3.39,
-      "avg": 3.39,
+      "avg": 3.38,
       "low": 1.69
     },
     {
@@ -15106,7 +15106,7 @@
       "regionReason": "intl-only-format",
       "added": "2021-05-06",
       "trend": 2.94,
-      "avg": 2.6,
+      "avg": 2.73,
       "low": 1.9
     },
     {
@@ -16336,7 +16336,7 @@
       "regionReason": "intl-set-name",
       "added": "2021-04-29",
       "trend": 20.74,
-      "avg": 18.67,
+      "avg": 18.78,
       "low": 22
     },
     {
@@ -16457,7 +16457,7 @@
       "added": "2021-04-26",
       "trend": 354.64,
       "avg": 550,
-      "low": null
+      "low": 189
     },
     {
       "id": 562031,
@@ -16936,7 +16936,7 @@
       "regionReason": "intl-only-format",
       "added": "2021-04-01",
       "trend": 421.21,
-      "avg": 401.8,
+      "avg": 402.11,
       "low": 260
     },
     {
@@ -16951,7 +16951,7 @@
       "regionReason": "intl-only-format",
       "added": "2021-04-01",
       "trend": 8.92,
-      "avg": 8.82,
+      "avg": 9.11,
       "low": 5.5
     },
     {
@@ -18315,7 +18315,7 @@
       "region": "japanese",
       "regionReason": "jp-only-format",
       "added": "2021-03-17",
-      "trend": 66.69,
+      "trend": 66.18,
       "avg": 50,
       "low": 39
     },
@@ -18360,8 +18360,8 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2021-03-16",
-      "trend": 3.58,
-      "avg": 7.58,
+      "trend": 3.33,
+      "avg": 9.62,
       "low": 3
     },
     {
@@ -18376,7 +18376,7 @@
       "regionReason": "name-marker",
       "added": "2021-03-16",
       "trend": 15.96,
-      "avg": 14.05,
+      "avg": 14.36,
       "low": 14.9
     },
     {
@@ -18495,9 +18495,9 @@
       "region": "japanese",
       "regionReason": "fallback",
       "added": "2021-03-15",
-      "trend": 491.35,
-      "avg": 489.33,
-      "low": 449
+      "trend": 489.2,
+      "avg": 464,
+      "low": 500
     },
     {
       "id": 550391,
@@ -19081,7 +19081,7 @@
       "regionReason": "intl-only-format",
       "added": "2020-12-15",
       "trend": 276.14,
-      "avg": 274.09,
+      "avg": 264.89,
       "low": 245
     },
     {
@@ -19096,7 +19096,7 @@
       "regionReason": "intl-only-format",
       "added": "2020-12-15",
       "trend": 7.98,
-      "avg": 7.82,
+      "avg": 7.99,
       "low": 5.8
     },
     {
@@ -19111,7 +19111,7 @@
       "regionReason": "intl-only-format",
       "added": "2020-12-10",
       "trend": 15.48,
-      "avg": 13.21,
+      "avg": 14.05,
       "low": 11.5
     },
     {
@@ -19141,7 +19141,7 @@
       "regionReason": "fallback",
       "added": "2020-11-25",
       "trend": 106.32,
-      "avg": 104.87,
+      "avg": 106.1,
       "low": 105
     },
     {
@@ -19230,7 +19230,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2020-09-01",
-      "trend": 300.82,
+      "trend": 300.4,
       "avg": 295.06,
       "low": 220
     },
@@ -19575,7 +19575,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2020-05-20",
-      "trend": 318.18,
+      "trend": 316.03,
       "avg": 315.83,
       "low": 320
     },
@@ -19590,7 +19590,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2020-05-20",
-      "trend": 11.87,
+      "trend": 11.47,
       "avg": 9.2,
       "low": 7.5
     },
@@ -19892,7 +19892,7 @@
       "added": "2019-07-02",
       "trend": 29.48,
       "avg": 33,
-      "low": 29.95
+      "low": 30
     },
     {
       "id": 377487,
@@ -20100,7 +20100,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2018-01-31",
-      "trend": 21.99,
+      "trend": 23.01,
       "avg": 24.62,
       "low": 17
     },
@@ -20130,7 +20130,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2017-12-14",
-      "trend": 25.59,
+      "trend": 25.5,
       "avg": 23.91,
       "low": 17.75
     },
@@ -20192,7 +20192,7 @@
       "added": "2017-06-29",
       "trend": 1068.23,
       "avg": 664.16,
-      "low": 449
+      "low": 449.9
     },
     {
       "id": 298777,
@@ -20205,7 +20205,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2017-06-29",
-      "trend": 14.92,
+      "trend": 20.21,
       "avg": 17.65,
       "low": 14
     },
@@ -20295,7 +20295,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2016-10-21",
-      "trend": 4497.62,
+      "trend": 4332.21,
       "avg": 4347.99,
       "low": 2987.6
     },
@@ -20475,7 +20475,7 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2015-05-05",
-      "trend": 98.23,
+      "trend": 98.38,
       "avg": 110,
       "low": 33
     },
@@ -20581,7 +20581,7 @@
       "regionReason": "intl-set-name",
       "added": "2015-05-04",
       "trend": 78.4,
-      "avg": 53.82,
+      "avg": 53.45,
       "low": 60
     },
     {
@@ -20672,7 +20672,7 @@
       "added": "2007-01-01",
       "trend": 2239.24,
       "avg": 2103,
-      "low": 3600
+      "low": 25000
     },
     {
       "id": 271823,
@@ -20687,7 +20687,7 @@
       "added": "2007-01-01",
       "trend": 1099.48,
       "avg": 1022.43,
-      "low": 400
+      "low": 350
     },
     {
       "id": 271824,
@@ -20822,7 +20822,7 @@
       "added": "2007-01-01",
       "trend": 175.86,
       "avg": 360,
-      "low": 64.99
+      "low": 60
     },
     {
       "id": 271833,
@@ -21106,8 +21106,8 @@
       "regionReason": "fallback",
       "added": "2007-01-01",
       "trend": 260.89,
-      "avg": 335.65,
-      "low": 119.9
+      "avg": 153.39,
+      "low": 130
     },
     {
       "id": 271852,
@@ -21211,7 +21211,7 @@
       "regionReason": "intl-only-format",
       "added": "2007-01-01",
       "trend": 375.31,
-      "avg": 189,
+      "avg": 179.16,
       "low": 139.9
     },
     {
@@ -21226,7 +21226,7 @@
       "regionReason": "intl-set-name",
       "added": "2007-01-01",
       "trend": 366.87,
-      "avg": 258.8,
+      "avg": 257.33,
       "low": 300
     },
     {
@@ -21255,9 +21255,9 @@
       "region": "international",
       "regionReason": "intl-only-format",
       "added": "2007-01-01",
-      "trend": 84,
+      "trend": 84.84,
       "avg": 90.56,
-      "low": 32
+      "low": 27.9
     },
     {
       "id": 271862,
@@ -21286,7 +21286,7 @@
       "regionReason": "intl-only-format",
       "added": "2007-01-01",
       "trend": 88.48,
-      "avg": 73,
+      "avg": 77.33,
       "low": 44.99
     },
     {
@@ -21302,7 +21302,7 @@
       "added": "2007-01-01",
       "trend": 987.1,
       "avg": 899.67,
-      "low": 999.99
+      "low": 969
     },
     {
       "id": 271865,
@@ -22502,7 +22502,7 @@
       "added": "2007-01-01",
       "trend": 2338.6,
       "avg": 4100,
-      "low": 6500
+      "low": 6100
     },
     {
       "id": 271945,
